@@ -1,4 +1,16 @@
 import testpic from './assets/testpic.jpg';
+
+import Box from '@mui/material/Box';
+import Grid from '@mui/material/Grid';
+
+const cardList = [
+    {content: "amazon", link: "Amazon", imgsrc: testpic},
+    {content: "amazon", link: "Amazon", imgsrc: testpic},
+    {content: "amazon", link: "Amazon", imgsrc: testpic},
+    {content: "amazon", link: "Amazon", imgsrc: testpic},
+    {content: "amazon", link: "Amazon", imgsrc: testpic},
+    {content: "amazon", link: "Amazon", imgsrc: testpic},
+]
 function CardHeadingAndLink({ heading, link }: { heading: string, link: string }) {
     return (<>
         <div>
@@ -24,20 +36,21 @@ function Cards({ content, link, imgsrc }: { content: string, link: string, imgsr
 
 function Services() {
     return (<>
-        <div className = "cardsSection">
-            <Cards content="test" link ="link" imgsrc={testpic} />
-            <Cards content="test" link ="link" imgsrc={testpic} />
-        </div>
-        
-        <div className = "cardsSection">
-            <Cards content="test" link ="link" imgsrc={testpic} />
-            <Cards content="test" link ="link" imgsrc={testpic} />
-        </div>
 
-        <div className = "cardsSection">
-            <Cards content="test" link ="link" imgsrc={testpic} />
-            <Cards content="test" link ="link" imgsrc={testpic} />
-        </div>
+        <Box sx={{ flexGrow: 1 } } className="cardSection">
+            <Grid container spacing={{ xs: 2, md: 3 }} columns={{ xs: 4, sm: 8, md: 12 }}>
+                {cardList.map((item, index) => (
+                <Grid key={index} size={{ xs: 2, sm: 4, md: 4 }}>
+                    <Cards
+                        content={item.content}
+                        link={item.link}
+                        imgsrc={item.imgsrc} />
+                </Grid>
+                ))}
+            </Grid>
+        </Box>
+        
+        
 
     </>);
 
