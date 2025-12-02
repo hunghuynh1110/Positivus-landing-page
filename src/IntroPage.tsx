@@ -83,14 +83,14 @@ function Header() {
 }
 
 function Logotypes() {
-    return (<>
+    return (
         <div className="logotypes">
             {logos.map((logo, index) => (
                 <img key={index} src={logo.src} alt={logo.alt} />
             ))}
         </div>
         
-    </>);
+    );
 }
 
 function IntroPage() {

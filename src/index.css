@@ -1,15 +1,17 @@
 .logotypes {
   display: flex;
-  justify-content: space-between; /* even spacing */
+  justify-content: space-between;
   align-items: center;
-  padding: 20px 0;
-  gap: 20px; /* spacing between logos */
+  padding-left: 40px;
+  padding-right: 40px;
+  gap: 5px; 
 }
 
 .logotypes img {
-  height: 60px; /* consistent height */
-  object-fit: contain; /* avoid distortion */
+  height: 60px; 
+  object-fit: contain; 
   opacity: 0.8;
+
 }
 
 
@@ -17,12 +19,11 @@
   border: 1px solid #999;
   border-radius: 8px;
 
-  /* REMOVE fixed height/width/line-height */
   font-size: 24px;
   font-weight: bold;
 
-  padding: 20px;         /* helps space inside the box */
-  display: flex;         /* centers content inside */
+  padding: 20px; 
+  display: flex;
   justify-content: center;
   align-items: center;
   
