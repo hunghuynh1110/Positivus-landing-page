@@ -1,0 +1,37 @@
+.logotypes {
+  display: flex;
+  justify-content: space-between; /* even spacing */
+  align-items: center;
+  padding: 20px 0;
+  gap: 20px; /* spacing between logos */
+}
+
+.logotypes img {
+  height: 60px; /* consistent height */
+  object-fit: contain; /* avoid distortion */
+  opacity: 0.8;
+}
+
+
+.cards {
+  border: 1px solid #999;
+  border-radius: 8px;
+
+  /* REMOVE fixed height/width/line-height */
+  font-size: 24px;
+  font-weight: bold;
+
+  padding: 20px;         /* helps space inside the box */
+  display: flex;         /* centers content inside */
+  justify-content: center;
+  align-items: center;
+  
+  background: white;
+}
+
+.cardsSection {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 4px;
+  gap: 20px;
+}
