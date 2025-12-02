@@ -1,3 +1,18 @@
+.logotypes {
+  display: flex;
+  justify-content: space-between; /* even spacing */
+  align-items: center;
+  padding: 20px 0;
+  gap: 20px; /* spacing between logos */
+}
+
+.logotypes img {
+  height: 60px; /* consistent height */
+  object-fit: contain; /* avoid distortion */
+  opacity: 0.8;
+}
+
+
 .cards {
   border: 1px solid #999;
   border-radius: 8px;
