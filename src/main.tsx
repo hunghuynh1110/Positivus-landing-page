@@ -10,8 +10,16 @@ import Testimonials from './Testimonials.tsx'
 import Contact from './Contact.tsx'
 import Footer from './Footer.tsx'
 
+import { createTheme, ThemeProvider } from "@mui/material/styles";
+
+const theme = createTheme({
+  typography: {
+    fontFamily: "Space Grotesk, sans-serif",
+  },
+});
+
 createRoot(document.getElementById('root')!).render(
-  <StrictMode>
+  <ThemeProvider theme={theme}>
     <IntroPage />
     <Services />
     <CaseStudies />
@@ -20,5 +28,5 @@ createRoot(document.getElementById('root')!).render(
     <Testimonials />
     <Contact />
     <Footer />
-  </StrictMode>,
+  </ThemeProvider>,
 )
