@@ -56,9 +56,9 @@ function Header() {
             container
             alignItems="center"
             spacing={4}
-            sx={{padding: 6}}
+            sx={{padding: 4}}
         >
-            <Grid size={5} display="flex" flexDirection="column" gap={3}>
+            <Grid size={6} display="flex" flexDirection="column" gap={3}>
                 <Typography variant="h3" fontWeight="bold">
                     Navigating the digital landscape for success
                 </Typography>
@@ -72,7 +72,7 @@ function Header() {
                 </Button>
             </Grid>
 
-            <Grid size={5} display="flex" justifyContent="center">
+            <Grid size={6} display="flex" justifyContent="right">
                 <Box src={speaker} component="img" alt="Speaker Icon"
                     sx={{ width: "100%", maxWidth: 500 }} />
             </Grid>
