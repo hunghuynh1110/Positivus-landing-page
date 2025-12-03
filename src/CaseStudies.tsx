@@ -47,7 +47,7 @@ function CaseStudies() {
                 display: "flex",
                 flexDirection: "column",
                 gap: 2,
-                fontSize: 12,
+                fontSize: 14,
                 padding: 1,
               }}
             >

@@ -17,7 +17,7 @@ function OpeningQuote({
       </Grid>
 
       <Grid size={5}>
-        <Typography variant="subtitle1" sx={{ fontSize: 12 }}>
+        <Typography variant="subtitle1" sx={{ fontSize: 14 }}>
           {secondaryContent}
         </Typography>
       </Grid>
