@@ -1,7 +1,7 @@
 import { Box, Typography, Divider } from "@mui/material";
 import OpeningQuote from "./OpeningQuote";
 import ArrowOutwardIcon from "@mui/icons-material/ArrowOutward";
-
+import React from "react";
 const casesContent = [
   {
     content:
@@ -31,7 +31,7 @@ function CaseStudies() {
           justifyContent: "center",
           margin: 2,
           padding: 2,
-          borderRadius: 4,
+          borderRadius: 4.5,
           backgroundColor: "black",
           color: "white",
           display: "flex",
@@ -39,15 +39,14 @@ function CaseStudies() {
         }}
       >
         {casesContent.map((caseItem, index) => (
-          <>
+          <React.Fragment key={index}>
             <Box
-              key={index}
               sx={{
                 flex: 1,
                 display: "flex",
                 flexDirection: "column",
                 gap: 2,
-                fontSize: 14,
+                fontSize: 18,
                 padding: 1,
               }}
             >
@@ -57,7 +56,7 @@ function CaseStudies() {
                 variant="inherit"
                 component="a"
                 sx={{
-                  fontSize: 14,
+                  fontSize: 20,
                   color: "#B9FF66",
                   cursor: "pointer",
                   textDecoration: "none",
@@ -83,7 +82,7 @@ function CaseStudies() {
                 sx={{ borderColor: "#555", mx: 3 }}
               />
             )}
-          </>
+          </React.Fragment>
         ))}
       </Box>
     </>
