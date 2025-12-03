@@ -40,7 +40,7 @@ function Navbar() {
           <Button color="inherit">Blog</Button>
           <Button
             variant="outlined"
-            sx={{ color: "black", borderColor: "black" }}
+            sx={{ color: "black", borderColor: "black", textTransform: "none" }}
           >
             Request a quote
           </Button>
@@ -55,14 +55,16 @@ export function HeaderBlock({
   secondaryContent,
   buttonContent,
   imageSrc,
+  width,
 }: {
   mainContent?: string;
   secondaryContent?: string;
   buttonContent?: string;
   imageSrc?: string;
+  width?: string;
 }) {
   return (
-    <Grid container alignItems="center" spacing={4} sx={{ padding: 4 }}>
+    <Grid container alignItems="center" spacing={4}>
       <Grid size={6} display="flex" flexDirection="column" gap={3}>
         <Typography variant="h3" fontWeight="bold">
           {mainContent}
@@ -79,6 +81,9 @@ export function HeaderBlock({
             color: "white",
             borderColor: "black",
             backgroundColor: "black",
+            wordfont: "normal",
+            textTransform: "none",
+            width: "fit-content",
           }}
         >
           {buttonContent}
@@ -90,7 +95,7 @@ export function HeaderBlock({
           src={imageSrc}
           component="img"
           alt="Speaker Icon"
-          sx={{ width: "100%", maxWidth: 500 }}
+          sx={{ width: "100%", maxWidth: { width } }}
         />
       </Grid>
     </Grid>
@@ -110,7 +115,7 @@ function Logotypes() {
 function IntroPage() {
   return (
     <>
-      <div className="landingPage">
+      <div className="introPage">
         <Navbar />
         <HeaderBlock
           mainContent="Navigating the digital landscape for success"
@@ -119,6 +124,7 @@ function IntroPage() {
           marketing, and content creation."
           buttonContent="Book a consultation"
           imageSrc={speaker}
+          width="600px"
         />
         <Logotypes />
       </div>

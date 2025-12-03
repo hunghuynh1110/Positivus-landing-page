@@ -21,7 +21,6 @@ const theme = createTheme({
 createRoot(document.getElementById("root")!).render(
   <ThemeProvider theme={theme}>
     <IntroPage />
-    <br />
     <Services />
     <CaseStudies />
     <WorkingProcess />

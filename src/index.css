@@ -2,18 +2,15 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-left: 40px;
-  padding-right: 40px;
-  gap: 5px; 
+
+  gap: 5px;
 }
 
 .logotypes img {
-  height: 60px; 
-  object-fit: contain; 
+  height: 60px;
+  object-fit: contain;
   opacity: 0.8;
-
 }
-
 
 .cards {
   border: 1px solid #999;
@@ -22,11 +19,11 @@
   font-size: 24px;
   font-weight: bold;
 
-  padding: 20px; 
+  padding: 20px;
   display: flex;
   justify-content: center;
   align-items: center;
-  
+
   background: white;
 }
 
@@ -35,4 +32,14 @@
   flex-wrap: wrap;
   padding: 4px;
   gap: 20px;
+}
+
+.introPage {
+  display: flex;
+  flex-direction: column;
+  gap: "70px";
+}
+
+body {
+  margin: 40px;
 }
