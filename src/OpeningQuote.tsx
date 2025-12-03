@@ -8,7 +8,7 @@ function OpeningQuote({
   secondaryContent?: string;
 }) {
   return (
-    <Grid container spacing={2}>
+    <Grid container spacing={2} mt={5} mb={5}>
       <Grid
         size="auto"
         sx={{

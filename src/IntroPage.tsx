@@ -62,7 +62,7 @@ export function HeaderBlock({
   imageSrc?: string;
 }) {
   return (
-    <Grid container alignItems="center" spacing={4} sx={{ padding: 4 }}>
+    <Grid container alignItems="center" spacing={4}>
       <Grid size={6} display="flex" flexDirection="column" gap={3}>
         <Typography variant="h3" fontWeight="bold">
           {mainContent}
@@ -79,6 +79,8 @@ export function HeaderBlock({
             color: "white",
             borderColor: "black",
             backgroundColor: "black",
+            wordfont: "normal",
+            textTransform: "none",
           }}
         >
           {buttonContent}

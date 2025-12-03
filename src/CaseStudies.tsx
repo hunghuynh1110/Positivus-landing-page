@@ -29,7 +29,6 @@ function CaseStudies() {
       <Box
         sx={{
           justifyContent: "center",
-          margin: 2,
           padding: 2,
           borderRadius: 4.5,
           backgroundColor: "black",
