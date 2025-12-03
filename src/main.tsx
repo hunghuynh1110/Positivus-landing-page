@@ -23,6 +23,7 @@ createRoot(document.getElementById("root")!).render(
     <IntroPage />
     <br />
     <Services />
+    <br />
     <CaseStudies />
     <WorkingProcess />
     <Team />

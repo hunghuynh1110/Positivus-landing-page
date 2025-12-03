@@ -14,6 +14,7 @@ import Typography from "@mui/material/Typography";
 import ArrowOutwardIcon from "@mui/icons-material/ArrowOutward";
 
 import { HeaderBlock } from "./IntroPage.tsx";
+import OpeningQuote from "./OpeningQuote.tsx";
 
 const cardList = [
   { content: "Search engine optimization", link: "Amazon", imgsrc: cardSearch },
@@ -143,22 +144,11 @@ function IlluCard({
 function Services() {
   return (
     <>
-      <Grid container spacing={2}>
-        <Grid
-          size="auto"
-          sx={{ backgroundColor: "#B9FF66", padding: 0.5, borderRadius: 1 }}
-        >
-          <Typography variant="h5">Services</Typography>
-        </Grid>
-
-        <Grid size={6}>
-          <Typography variant="h6" sx={{ fontSize: 10 }}>
-            At our digital marketing agency, we offer a range of services to
-            help businesses grow and succeed online. These services include:
-          </Typography>
-        </Grid>
-        <Grid size="auto"></Grid>
-      </Grid>
+      <OpeningQuote
+        mainContent="Services"
+        secondaryContent="At our digital marketing agency, we offer a range of services to
+            help businesses grow and succeed online. These services include:"
+      />
 
       <br />
 
