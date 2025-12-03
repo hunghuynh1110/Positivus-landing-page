@@ -11,7 +11,14 @@ function OpeningQuote({
     <Grid container spacing={2}>
       <Grid
         size="auto"
-        sx={{ backgroundColor: "#B9FF66", padding: 0.5, borderRadius: 1 }}
+        sx={{
+          backgroundColor: "#B9FF66",
+          padding: 0.5,
+          borderRadius: 1,
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+        }}
       >
         <Typography variant="h5">{mainContent}</Typography>
       </Grid>
