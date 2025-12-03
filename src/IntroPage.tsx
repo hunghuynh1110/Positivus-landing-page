@@ -40,7 +40,7 @@ function Navbar() {
           <Button color="inherit">Blog</Button>
           <Button
             variant="outlined"
-            sx={{ color: "black", borderColor: "black" }}
+            sx={{ color: "black", borderColor: "black", textTransform: "none" }}
           >
             Request a quote
           </Button>
