@@ -34,10 +34,10 @@
   gap: 20px;
 }
 
-.landingPage {
+.introPage {
   display: flex;
   flex-direction: column;
-  gap: 70px;
+  gap: "70px";
 }
 
 body {

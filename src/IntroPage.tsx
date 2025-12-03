@@ -115,7 +115,7 @@ function Logotypes() {
 function IntroPage() {
   return (
     <>
-      <div className="landingPage">
+      <div className="introPage">
         <Navbar />
         <HeaderBlock
           mainContent="Navigating the digital landscape for success"
