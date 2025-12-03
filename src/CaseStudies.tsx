@@ -65,7 +65,14 @@ function CaseStudies() {
                 href="link"
               >
                 Learn more
-                <ArrowOutwardIcon />
+                <ArrowOutwardIcon
+                  sx={{
+                    fontSize: 16,
+                    verticalAlign: "middle",
+                    ml: 0.5,
+                    padding: "2px",
+                  }}
+                />
               </Typography>
             </Box>
 
