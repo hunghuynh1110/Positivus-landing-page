@@ -29,8 +29,8 @@ function CaseStudies() {
       <Box
         sx={{
           justifyContent: "center",
-          padding: 2,
-          borderRadius: 4.5,
+          padding: 5,
+          borderRadius: 10,
           backgroundColor: "black",
           color: "white",
           display: "flex",
@@ -65,10 +65,9 @@ function CaseStudies() {
                 Learn more
                 <ArrowOutwardIcon
                   sx={{
-                    fontSize: 16,
+                    fontSize: 20,
                     verticalAlign: "middle",
                     ml: 0.5,
-                    padding: "2px",
                   }}
                 />
               </Typography>
