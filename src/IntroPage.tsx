@@ -50,18 +50,26 @@ function Navbar() {
   );
 }
 
-function Header() {
+export function HeaderBlock({
+  mainContent,
+  secondaryContent,
+  buttonContent,
+  imageSrc,
+}: {
+  mainContent?: string;
+  secondaryContent?: string;
+  buttonContent?: string;
+  imageSrc?: string;
+}) {
   return (
     <Grid container alignItems="center" spacing={4} sx={{ padding: 4 }}>
       <Grid size={6} display="flex" flexDirection="column" gap={3}>
         <Typography variant="h3" fontWeight="bold">
-          Navigating the digital landscape for success
+          {mainContent}
         </Typography>
 
         <Typography variant="body1" sx={{ mb: 3 }}>
-          Our digital marketing agency helps businesses grow and succeed online
-          through a range of services including SEO, PPC, social media
-          marketing, and content creation.
+          {secondaryContent}
         </Typography>
 
         <Button
@@ -73,13 +81,13 @@ function Header() {
             backgroundColor: "black",
           }}
         >
-          Book a consultation
+          {buttonContent}
         </Button>
       </Grid>
 
-      <Grid size={6} display="flex" justifyContent="right">
+      <Grid size={6} display="flex" justifyContent="center">
         <Box
-          src={speaker}
+          src={imageSrc}
           component="img"
           alt="Speaker Icon"
           sx={{ width: "100%", maxWidth: 500 }}
@@ -104,7 +112,14 @@ function IntroPage() {
     <>
       <div className="landingPage">
         <Navbar />
-        <Header />
+        <HeaderBlock
+          mainContent="Navigating the digital landscape for success"
+          secondaryContent="Our digital marketing agency helps businesses grow and succeed online
+          through a range of services including SEO, PPC, social media
+          marketing, and content creation."
+          buttonContent="Book a consultation"
+          imageSrc={speaker}
+        />
         <Logotypes />
       </div>
     </>
