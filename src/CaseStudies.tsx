@@ -29,7 +29,7 @@ function CaseStudies() {
       <Box
         sx={{
           justifyContent: "center",
-          padding: 5,
+          padding: " 70px 70px 60px 60px",
           borderRadius: 10,
           backgroundColor: "black",
           color: "white",
@@ -46,7 +46,6 @@ function CaseStudies() {
                 flexDirection: "column",
                 gap: 2,
                 fontSize: 18,
-                padding: 1,
               }}
             >
               {caseItem.content}
@@ -77,7 +76,13 @@ function CaseStudies() {
               <Divider
                 orientation="vertical"
                 flexItem
-                sx={{ borderColor: "#555", mx: 3 }}
+                sx={{
+                  borderWidth: 1,
+                  borderColor: "white",
+                  mx: 3,
+                  marginLeft: "64px",
+                  marginRight: "64px",
+                }}
               />
             )}
           </React.Fragment>

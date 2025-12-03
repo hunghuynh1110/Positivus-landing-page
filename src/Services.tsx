@@ -171,12 +171,21 @@ function Services() {
 
       <br />
       <br />
-      <div style={{ borderRadius: 30, backgroundColor: "#F3F3F3" }}>
+
+      <div
+        style={{
+          borderRadius: 30,
+          backgroundColor: "#F3F3F3",
+          paddingLeft: "60px",
+          paddingRight: "60px",
+        }}
+      >
         <HeaderBlock
           mainContent="Lets make things happen"
           secondaryContent="Contact us today to learn more about how our digital marketing services can help your business grow and succeed online."
           buttonContent="Get your free proposal"
           imageSrc={cardFinal}
+          width="359px"
         />
       </div>
     </>

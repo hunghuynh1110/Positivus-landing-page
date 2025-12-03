@@ -55,11 +55,13 @@ export function HeaderBlock({
   secondaryContent,
   buttonContent,
   imageSrc,
+  width,
 }: {
   mainContent?: string;
   secondaryContent?: string;
   buttonContent?: string;
   imageSrc?: string;
+  width?: string;
 }) {
   return (
     <Grid container alignItems="center" spacing={4}>
@@ -81,6 +83,7 @@ export function HeaderBlock({
             backgroundColor: "black",
             wordfont: "normal",
             textTransform: "none",
+            width: "fit-content",
           }}
         >
           {buttonContent}
@@ -92,7 +95,7 @@ export function HeaderBlock({
           src={imageSrc}
           component="img"
           alt="Speaker Icon"
-          sx={{ width: "100%", maxWidth: 500 }}
+          sx={{ width: "100%", maxWidth: { width } }}
         />
       </Grid>
     </Grid>
@@ -121,6 +124,7 @@ function IntroPage() {
           marketing, and content creation."
           buttonContent="Book a consultation"
           imageSrc={speaker}
+          width="600px"
         />
         <Logotypes />
       </div>
