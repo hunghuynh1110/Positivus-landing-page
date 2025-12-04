@@ -75,8 +75,8 @@ function CaseStudies() {
                 orientation="vertical"
                 flexItem
                 sx={{
-                  borderWidth: 0.5,
                   borderColor: "white",
+                  width: "1px",
                   mx: 3,
                   marginLeft: "64px",
                   marginRight: "64px",

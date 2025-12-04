@@ -113,7 +113,7 @@ function TeamCard({
 
       <Divider
         variant="middle"
-        sx={{ border: "0.5px black solid", marginTop: "5px" }}
+        sx={{ borderColor: "black", height: "1px", marginTop: "5px" }}
       />
 
       <CardContent sx={{ flexGrow: 1 }}>

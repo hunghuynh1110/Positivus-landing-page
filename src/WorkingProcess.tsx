@@ -89,7 +89,7 @@ function ProcessCard({
         </AccordionSummary>
         <Divider
           variant="middle"
-          sx={{ border: "0.5px black solid", mb: "20px" }}
+          sx={{ borderColor: "black", height: "1px", mb: "20px" }}
         />
         <AccordionDetails>{description}</AccordionDetails>
       </Accordion>
