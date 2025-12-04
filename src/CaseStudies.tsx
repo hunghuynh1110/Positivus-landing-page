@@ -45,21 +45,19 @@ function CaseStudies() {
                 display: "flex",
                 flexDirection: "column",
                 gap: 2,
-                fontSize: 18,
               }}
             >
-              {caseItem.content}
+              <Typography variant="body2">{caseItem.content}</Typography>
 
               <Typography
-                variant="inherit"
+                variant="body1"
                 component="a"
+                href="link"
                 sx={{
-                  fontSize: 20,
                   color: "#B9FF66",
                   cursor: "pointer",
                   textDecoration: "none",
                 }}
-                href="link"
               >
                 Learn more
                 <ArrowOutwardIcon
