@@ -89,7 +89,6 @@ function TeamCard({
       }}
     >
       <CardHeader
-        sx={{ height: "25%" }}
         avatar={<img src={imgSrc} style={{ width: "70px", height: "70px" }} />}
         action={
           <IconButton component="a" href={linkedInLink}>
@@ -111,9 +110,9 @@ function TeamCard({
         subheader={position}
       />
 
-      <Divider2 orientation="horizontal" color="black" spacing="15px" />
+      <Divider2 orientation="horizontal" color="black" spacing="13px" />
 
-      <CardContent sx={{ flexGrow: 1 }}>
+      <CardContent>
         <Typography variant="body2">{bio}</Typography>
       </CardContent>
     </Card>
