@@ -72,7 +72,7 @@ function IlluCard({
         height: 150,
         backgroundColor: cardStyle[style!].cardBackground,
         borderRadius: 5,
-        boxShadow: 20,
+        boxShadow: "0px 3px 0px rgba(0,0,0,0.8)",
       }}
     >
       <Box sx={{ display: "flex", flexDirection: "column" }}>

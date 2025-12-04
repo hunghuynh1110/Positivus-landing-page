@@ -124,7 +124,7 @@ function IntroPage() {
           marketing, and content creation."
           buttonContent="Book a consultation"
           imageSrc={speaker}
-          width="600px"
+          width="500px"
         />
         <Logotypes />
       </div>
