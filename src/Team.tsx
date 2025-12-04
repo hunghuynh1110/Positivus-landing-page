@@ -5,6 +5,7 @@ import Typography from "@mui/material/Typography";
 import Grid from "@mui/material/Grid";
 import Avatar from "@mui/material/Avatar";
 import Divider from "@mui/material/Divider";
+import Button from "@mui/material/Button";
 import Box from "@mui/material/Box";
 import LinkedInIcon from "@mui/icons-material/LinkedIn";
 
@@ -131,6 +132,7 @@ function Team() {
         container
         spacing={{ xs: 2, md: 3 }}
         columns={{ xs: 4, sm: 8, md: 12 }}
+        sx={{ marginBottom: "20px" }}
       >
         {teamMembers.map((member, index) => (
           <Grid key={index} size={{ xs: 2, sm: 4, md: 4 }}>
@@ -144,6 +146,21 @@ function Team() {
           </Grid>
         ))}
       </Grid>
+
+      <Box sx={{ display: "flex", justifyContent: "flex-end" }}>
+        <Button
+          variant="contained"
+          href="test"
+          sx={{
+            color: "white",
+            backgroundColor: "black",
+            textTransform: "none",
+            width: "200px",
+          }}
+        >
+          See all team
+        </Button>
+      </Box>
     </>
   );
 }
