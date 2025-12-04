@@ -5,11 +5,8 @@ import AccordionSummary from "@mui/material/AccordionSummary";
 import AccordionDetails from "@mui/material/AccordionDetails";
 import Typography from "@mui/material/Typography";
 import { Divider, Box } from "@mui/material";
-import React, { useState } from "react";
 
-import AddCircleOutlineIcon from "@mui/icons-material/AddCircleOutline";
-import RemoveCircleOutlineIcon from "@mui/icons-material/RemoveCircleOutline";
-
+import { IconButton } from "@mui/material";
 const processes = [
   {
     Step: "Consultation",
@@ -28,6 +25,23 @@ const processes = [
   { Step: "Reporting and Communication", Description: "Not yet implemented." },
   { Step: "Continual Improvement", Description: "Not yet implemented." },
 ];
+
+function CircleOutline({ icon }: { icon?: string }) {
+  return (
+    <IconButton
+      sx={{
+        fontSize: 40,
+        color: "black",
+        border: "1px black solid",
+        width: "40px",
+        height: "40px",
+        backgroundColor: "#F3F3F3",
+      }}
+    >
+      {icon}
+    </IconButton>
+  );
+}
 
 function ProcessCard({
   step,
@@ -51,18 +65,14 @@ function ProcessCard({
           border: "0.5px black solid",
           borderRadius: "30px",
           boxShadow: "0px 4px 0px rgba(0,0,0,0.8)",
-          backgroundColor: expanded ? "#B9FF66" : "white",
+          backgroundColor: expanded ? "#B9FF66" : "#F3F3F3",
           py: "30px",
           px: "20px",
         }}
       >
         <AccordionSummary
           expandIcon={
-            expanded ? (
-              <AddCircleOutlineIcon sx={{ fontSize: 45 }} />
-            ) : (
-              <RemoveCircleOutlineIcon sx={{ fontSize: 45 }} />
-            )
+            expanded ? <CircleOutline icon="-" /> : <CircleOutline icon="+" />
           }
         >
           <Box display="flex" gap={2}>
@@ -91,6 +101,7 @@ function WorkingProcess() {
         mainContent="Our Working Process"
         secondaryContent="Step-by-Step Guide to Achieving Your Business Goals"
       />
+
       {processes.map((process, index) => (
         <div key={index}>
           <ProcessCard
