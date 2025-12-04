@@ -102,6 +102,7 @@ function TeamCard({
                 bgcolor: "black",
                 color: "#B9FF66",
                 fontSize: 12,
+                fontWeight: "bold",
               }}
             >
               in

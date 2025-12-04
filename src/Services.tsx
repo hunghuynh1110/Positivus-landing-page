@@ -71,6 +71,7 @@ function IlluCard({
         justifyContent: "space-between",
         height: 150,
         backgroundColor: cardStyle[style!].cardBackground,
+        border: "1px black solid",
         borderRadius: 5,
         boxShadow: "0px 3px 0px rgba(0,0,0,0.8)",
       }}
