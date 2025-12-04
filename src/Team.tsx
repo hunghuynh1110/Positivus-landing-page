@@ -3,7 +3,6 @@ import Card from "@mui/material/Card";
 import Typography from "@mui/material/Typography";
 import Grid from "@mui/material/Grid";
 import Avatar from "@mui/material/Avatar";
-import Divider from "@mui/material/Divider";
 import Button from "@mui/material/Button";
 import Box from "@mui/material/Box";
 
@@ -13,6 +12,7 @@ import human3 from "./assets/teamPortraits/humanblob3.svg";
 import human4 from "./assets/teamPortraits/humanblob4.svg";
 import human5 from "./assets/teamPortraits/humanblob5.svg";
 import human6 from "./assets/teamPortraits/humanblob6.svg";
+import Divider2 from "./Divider2";
 
 import { CardContent, CardHeader } from "@mui/material";
 import IconButton from "@mui/material/IconButton";
@@ -111,10 +111,7 @@ function TeamCard({
         subheader={position}
       />
 
-      <Divider
-        variant="middle"
-        sx={{ borderColor: "black", height: "1px", marginTop: "5px" }}
-      />
+      <Divider2 orientation="horizontal" color="black" spacing="40px" />
 
       <CardContent sx={{ flexGrow: 1 }}>
         <Typography variant="body2">{bio}</Typography>

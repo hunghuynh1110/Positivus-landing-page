@@ -3,8 +3,9 @@ import Accordion from "@mui/material/Accordion";
 import AccordionSummary from "@mui/material/AccordionSummary";
 import AccordionDetails from "@mui/material/AccordionDetails";
 import Typography from "@mui/material/Typography";
-import { Divider, Box } from "@mui/material";
+import { Box } from "@mui/material";
 import { useState } from "react";
+import Divider2 from "./Divider2";
 
 const processes = [
   {
@@ -87,10 +88,11 @@ function ProcessCard({
             </Typography>
           </Box>
         </AccordionSummary>
-        <Divider
+        {/* <Divider
           variant="middle"
           sx={{ borderColor: "black", height: "1px", mb: "20px" }}
-        />
+        /> */}
+        <Divider2 orientation="horizontal" color="black" spacing="10px" />
         <AccordionDetails>{description}</AccordionDetails>
       </Accordion>
     </div>

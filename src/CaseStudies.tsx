@@ -1,7 +1,8 @@
-import { Box, Typography, Divider } from "@mui/material";
+import { Box, Typography } from "@mui/material";
 import OpeningQuote from "./OpeningQuote";
 import ArrowOutwardIcon from "@mui/icons-material/ArrowOutward";
 import React from "react";
+import Divider2 from "./Divider2";
 const casesContent = [
   {
     content:
@@ -71,17 +72,7 @@ function CaseStudies() {
             </Box>
 
             {index < casesContent.length - 1 && (
-              <Divider
-                orientation="vertical"
-                flexItem
-                sx={{
-                  borderColor: "white",
-                  width: "1px",
-                  mx: 3,
-                  marginLeft: "64px",
-                  marginRight: "64px",
-                }}
-              />
+              <Divider2 orientation="vertical" color="white" spacing="64px" />
             )}
           </React.Fragment>
         ))}
