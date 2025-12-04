@@ -6,6 +6,7 @@ import Grid from "@mui/material/Grid";
 import Avatar from "@mui/material/Avatar";
 import Divider from "@mui/material/Divider";
 import Box from "@mui/material/Box";
+import LinkedInIcon from "@mui/icons-material/LinkedIn";
 
 import human1 from "./assets/teamPortraits/human1.svg";
 import human2 from "./assets/teamPortraits/human2.svg";
@@ -13,7 +14,8 @@ import human3 from "./assets/teamPortraits/human3.svg";
 import human4 from "./assets/teamPortraits/human4.svg";
 import human5 from "./assets/teamPortraits/human5.svg";
 import human6 from "./assets/teamPortraits/human6.svg";
-import { CardContent } from "@mui/material";
+import { CardContent, CardHeader } from "@mui/material";
+import IconButton from "@mui/material/IconButton";
 
 const teamMembers = [
   {
@@ -74,24 +76,40 @@ function TeamCard({
   imgSrc?: string;
 }) {
   return (
-    <Card variant="outlined" sx={{ padding: "30px" }}>
-      <CardContent>
-        <Box sx={{ display: "flex", gap: "4px" }}>
-          <Avatar src={imgSrc} alt={name} />
-          <div>
-            <Typography variant="h5" fontWeight="bold">
-              {name}
-            </Typography>
-            <Typography>{position}</Typography>
-          </div>
-        </Box>
+    <Card
+      elevation={4}
+      variant="outlined"
+      sx={{
+        padding: "30px",
+        borderRadius: "30px",
+        borderColor: "black",
+      }}
+    >
+      <CardHeader
+        avatar={<Avatar src={imgSrc} alt={name} />}
+        action={
+          <IconButton>
+            <Avatar
+              sx={{
+                width: 32,
+                height: 32,
+                bgcolor: "black",
+                color: "#B9FF66",
+                fontSize: 16,
+              }}
+            >
+              in
+            </Avatar>
+          </IconButton>
+        }
+        title={<Typography fontWeight="bold">{name}</Typography>}
+        subheader={position}
+      />
 
-        <Divider
-          orientation="horizontal"
-          flexItem
-          sx={{ border: "0.8px solid black" }}
-        />
-        <Typography>{bio}</Typography>
+      <Divider />
+
+      <CardContent>
+        <Typography variant="body2">{bio}</Typography>
       </CardContent>
     </Card>
   );
