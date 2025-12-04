@@ -111,7 +111,7 @@ function TeamCard({
         subheader={position}
       />
 
-      <Divider2 orientation="horizontal" color="black" spacing="40px" />
+      <Divider2 orientation="horizontal" color="black" spacing="15px" />
 
       <CardContent sx={{ flexGrow: 1 }}>
         <Typography variant="body2">{bio}</Typography>
