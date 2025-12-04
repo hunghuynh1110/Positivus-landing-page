@@ -7,6 +7,9 @@ import { Box } from "@mui/material";
 import { useState } from "react";
 import Divider2 from "./Divider2";
 
+import AddIcon from "@mui/icons-material/Add";
+import RemoveIcon from "@mui/icons-material/Remove";
+
 const processes = [
   {
     Step: "Consultation",
@@ -26,7 +29,7 @@ const processes = [
   { Step: "Continual Improvement", Description: "Not yet implemented." },
 ];
 
-function OwnCircle({ icon }: { icon?: string }) {
+function OwnCircle({ icon }: { icon?: React.ReactNode }) {
   return (
     <Box
       sx={{
@@ -76,7 +79,11 @@ function ProcessCard({
       >
         <AccordionSummary
           expandIcon={
-            expanded ? <OwnCircle icon="-" /> : <OwnCircle icon="+" />
+            expanded ? (
+              <OwnCircle icon={<RemoveIcon />} />
+            ) : (
+              <OwnCircle icon={<AddIcon />} />
+            )
           }
         >
           <Box display="flex" gap={2}>
