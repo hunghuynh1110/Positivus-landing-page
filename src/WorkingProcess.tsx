@@ -4,9 +4,11 @@ import AccordionActions from "@mui/material/AccordionActions";
 import AccordionSummary from "@mui/material/AccordionSummary";
 import AccordionDetails from "@mui/material/AccordionDetails";
 import Typography from "@mui/material/Typography";
-import ExpandMoreIcon from "@mui/icons-material/ExpandMore";
-import { Divider } from "@mui/material";
+import { Divider, Box } from "@mui/material";
 import React, { useState } from "react";
+
+import AddCircleOutlineIcon from "@mui/icons-material/AddCircleOutline";
+import RemoveCircleOutlineIcon from "@mui/icons-material/RemoveCircleOutline";
 
 const processes = [
   {
@@ -42,28 +44,40 @@ function ProcessCard({
   return (
     <div style={{ marginBottom: "20px" }}>
       <Accordion
+        square={true}
         expanded={expanded}
         onChange={() => setExpanded((prev) => !prev)}
         sx={{
           border: "0.5px black solid",
           borderRadius: "30px",
-          boxShadow: "0px 3px 0px rgba(0,0,0,0.8)",
+          boxShadow: "0px 4px 0px rgba(0,0,0,0.8)",
           backgroundColor: expanded ? "#B9FF66" : "white",
+          py: "30px",
+          px: "20px",
         }}
       >
         <AccordionSummary
-          expandIcon={<ExpandMoreIcon />}
-          aria-controls="panel1-content"
-          id="panel1-header"
+          expandIcon={
+            expanded ? (
+              <AddCircleOutlineIcon sx={{ fontSize: 45 }} />
+            ) : (
+              <RemoveCircleOutlineIcon sx={{ fontSize: 45 }} />
+            )
+          }
         >
-          <Typography variant="h4" component="span">
-            {formatNumber(index + 1)}
-          </Typography>
-          <Typography variant="h6" alignContent="center">
-            {step}
-          </Typography>
+          <Box display="flex" gap={2}>
+            <Typography variant="h3" component="span">
+              {formatNumber(index + 1)}
+            </Typography>
+            <Typography variant="h5" alignContent="center">
+              {step}
+            </Typography>
+          </Box>
         </AccordionSummary>
-        <Divider variant="middle" sx={{ border: "0.5px black solid" }} />{" "}
+        <Divider
+          variant="middle"
+          sx={{ border: "0.5px black solid", mb: "20px" }}
+        />
         <AccordionDetails>{description}</AccordionDetails>
       </Accordion>
     </div>
@@ -78,11 +92,13 @@ function WorkingProcess() {
         secondaryContent="Step-by-Step Guide to Achieving Your Business Goals"
       />
       {processes.map((process, index) => (
-        <ProcessCard
-          step={process.Step}
-          description={process.Description}
-          index={index}
-        />
+        <div key={index}>
+          <ProcessCard
+            step={process.Step}
+            description={process.Description}
+            index={index}
+          />
+        </div>
       ))}
     </>
   );
