@@ -58,7 +58,7 @@ const teamMembers = [
   {
     name: "Sarah Kim",
     position: "Content Creator",
-    bio: "2+ years of experience in writing and editing. <br> Skilled in creating compelling, SEO-optimized content for various industries",
+    bio: "2+ years of experience in writing and editing. Skilled in creating compelling, SEO-optimized content for various industries",
     linkedInLink: "test",
     imgSrc: human6,
   },
