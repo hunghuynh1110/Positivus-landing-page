@@ -1,13 +1,11 @@
 import OpeningQuote from "./OpeningQuote";
 import Card from "@mui/material/Card";
-import React from "react";
 import Typography from "@mui/material/Typography";
 import Grid from "@mui/material/Grid";
 import Avatar from "@mui/material/Avatar";
 import Divider from "@mui/material/Divider";
 import Button from "@mui/material/Button";
 import Box from "@mui/material/Box";
-import LinkedInIcon from "@mui/icons-material/LinkedIn";
 
 import human1 from "./assets/teamPortraits/humanblob1.svg";
 import human2 from "./assets/teamPortraits/humanblob2.svg";
