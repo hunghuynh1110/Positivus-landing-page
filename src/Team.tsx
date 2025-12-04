@@ -8,12 +8,13 @@ import Divider from "@mui/material/Divider";
 import Box from "@mui/material/Box";
 import LinkedInIcon from "@mui/icons-material/LinkedIn";
 
-import human1 from "./assets/teamPortraits/human1.svg";
-import human2 from "./assets/teamPortraits/human2.svg";
-import human3 from "./assets/teamPortraits/human3.svg";
-import human4 from "./assets/teamPortraits/human4.svg";
-import human5 from "./assets/teamPortraits/human5.svg";
-import human6 from "./assets/teamPortraits/human6.svg";
+import human1 from "./assets/teamPortraits/humanblob1.svg";
+import human2 from "./assets/teamPortraits/humanblob2.svg";
+import human3 from "./assets/teamPortraits/humanblob3.svg";
+import human4 from "./assets/teamPortraits/humanblob4.svg";
+import human5 from "./assets/teamPortraits/humanblob5.svg";
+import human6 from "./assets/teamPortraits/humanblob6.svg";
+
 import { CardContent, CardHeader } from "@mui/material";
 import IconButton from "@mui/material/IconButton";
 
@@ -89,7 +90,7 @@ function TeamCard({
     >
       <CardHeader
         sx={{ height: "25%" }}
-        avatar={<Avatar src={imgSrc} alt={name} />}
+        avatar={<img src={imgSrc} style={{ width: "70px", height: "70px" }} />}
         action={
           <IconButton component="a" href={linkedInLink}>
             <Avatar
