@@ -87,6 +87,7 @@ function TeamCard({
         height: "100%",
         display: "flex",
         flexDirection: "column",
+        boxShadow: "0px 3px 0px rgba(0,0,0,0.8)",
       }}
     >
       <CardHeader
