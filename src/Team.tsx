@@ -80,22 +80,25 @@ function TeamCard({
       elevation={4}
       variant="outlined"
       sx={{
-        padding: "30px",
         borderRadius: "30px",
         borderColor: "black",
+        height: "100%",
+        display: "flex",
+        flexDirection: "column",
       }}
     >
       <CardHeader
+        sx={{ height: "25%" }}
         avatar={<Avatar src={imgSrc} alt={name} />}
         action={
-          <IconButton>
+          <IconButton component="a" href={linkedInLink}>
             <Avatar
               sx={{
-                width: 32,
-                height: 32,
+                width: 20,
+                height: 20,
                 bgcolor: "black",
                 color: "#B9FF66",
-                fontSize: 16,
+                fontSize: 12,
               }}
             >
               in
@@ -106,9 +109,9 @@ function TeamCard({
         subheader={position}
       />
 
-      <Divider />
+      <Divider variant="middle" />
 
-      <CardContent>
+      <CardContent sx={{ flexGrow: 1 }}>
         <Typography variant="body2">{bio}</Typography>
       </CardContent>
     </Card>
@@ -131,7 +134,6 @@ function Team() {
         {teamMembers.map((member, index) => (
           <Grid key={index} size={{ xs: 2, sm: 4, md: 4 }}>
             <TeamCard
-              key={index}
               name={member.name}
               position={member.position}
               bio={member.bio}
