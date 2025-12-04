@@ -32,7 +32,7 @@ function Navbar() {
           </Typography>
         </Box>
 
-        <Box sx={{ display: "flex", gap: 4 }}>
+        <Box sx={{ display: "flex", gap: 2 }}>
           <Button color="inherit">About us</Button>
           <Button color="inherit">Services</Button>
           <Button color="inherit">Use Cases</Button>

@@ -7,7 +7,6 @@ import Typography from "@mui/material/Typography";
 import { Divider, Box } from "@mui/material";
 import React, { useState } from "react";
 
-import { IconButton } from "@mui/material";
 const processes = [
   {
     Step: "Consultation",
@@ -27,20 +26,24 @@ const processes = [
   { Step: "Continual Improvement", Description: "Not yet implemented." },
 ];
 
-function CircleOutline({ icon }: { icon?: string }) {
+function OwnCircle({ icon }: { icon?: string }) {
   return (
-    <IconButton
+    <Box
       sx={{
         fontSize: 40,
         color: "black",
         border: "1px black solid",
+        borderRadius: 45,
         width: "40px",
         height: "40px",
         backgroundColor: "#F3F3F3",
+        display: "flex", // ⭐ center horizontally + vertically
+        alignItems: "center",
+        justifyContent: "center",
       }}
     >
       {icon}
-    </IconButton>
+    </Box>
   );
 }
 
@@ -73,7 +76,7 @@ function ProcessCard({
       >
         <AccordionSummary
           expandIcon={
-            expanded ? <CircleOutline icon="-" /> : <CircleOutline icon="+" />
+            expanded ? <OwnCircle icon="-" /> : <OwnCircle icon="+" />
           }
         >
           <Box display="flex" gap={2}>
