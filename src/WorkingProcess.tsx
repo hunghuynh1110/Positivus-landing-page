@@ -6,11 +6,13 @@ import AccordionDetails from "@mui/material/AccordionDetails";
 import Typography from "@mui/material/Typography";
 import ExpandMoreIcon from "@mui/icons-material/ExpandMore";
 import { Divider } from "@mui/material";
+import React, { useState } from "react";
 
 const processes = [
   {
     Step: "Consultation",
-    Description: "Understanding your business needs and goals.",
+    Description:
+      "During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.",
   },
   {
     Step: "Research and Strategy Development",
@@ -35,9 +37,20 @@ function ProcessCard({
   index: number;
 }) {
   const formatNumber = (n: number) => String(n).padStart(2, "0");
+  const [expanded, setExpanded] = useState(false);
+
   return (
-    <div>
-      <Accordion>
+    <div style={{ marginBottom: "20px" }}>
+      <Accordion
+        expanded={expanded}
+        onChange={() => setExpanded((prev) => !prev)}
+        sx={{
+          border: "0.5px black solid",
+          borderRadius: "30px",
+          boxShadow: "0px 3px 0px rgba(0,0,0,0.8)",
+          backgroundColor: expanded ? "#B9FF66" : "white",
+        }}
+      >
         <AccordionSummary
           expandIcon={<ExpandMoreIcon />}
           aria-controls="panel1-content"
@@ -46,12 +59,11 @@ function ProcessCard({
           <Typography variant="h4" component="span">
             {formatNumber(index + 1)}
           </Typography>
-          <Typography variant="h5" alignContent="center">
+          <Typography variant="h6" alignContent="center">
             {step}
           </Typography>
         </AccordionSummary>
-
-        <Divider />
+        <Divider variant="middle" sx={{ border: "0.5px black solid" }} />{" "}
         <AccordionDetails>{description}</AccordionDetails>
       </Accordion>
     </div>
