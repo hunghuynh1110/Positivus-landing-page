@@ -6,7 +6,6 @@ import { Button, Box } from "@mui/material";
 import { Typography } from "@mui/material";
 import * as React from "react";
 import { useTheme } from "@mui/material/styles";
-
 const bubbleBgColor = "#191A23";
 
 const testimonials = [
@@ -94,9 +93,9 @@ function TextMobileStepper() {
             disabled={activeStep == maxSteps - 1}
           >
             {theme.direction === "rtl" ? (
-              <KeyboardArrowLeft />
+              <KeyboardArrowLeft sx={{ fontSize: 40 }} />
             ) : (
-              <KeyboardArrowRight />
+              <KeyboardArrowRight sx={{ fontSize: 40 }} />
             )}
           </Button>
         }
@@ -108,15 +107,20 @@ function TextMobileStepper() {
             disabled={activeStep === 0}
           >
             {theme.direction === "rtl" ? (
-              <KeyboardArrowRight />
+              <KeyboardArrowRight sx={{ fontSize: 40 }} />
             ) : (
-              <KeyboardArrowLeft />
+              <KeyboardArrowLeft sx={{ fontSize: 40 }} />
             )}
           </Button>
         }
         sx={{
           backgroundColor: bubbleBgColor,
-          "& .MuiMobileStepper-dot": { backgroundColor: "white" },
+          height: 60,
+          "& .MuiMobileStepper-dot": {
+            width: 10,
+            height: 10,
+            backgroundColor: "white",
+          },
           "& .MuiMobileStepper-dotActive": { backgroundColor: "#B9FF66" },
 
           width: "90%",
