@@ -6,6 +6,24 @@ import React, { useState } from "react";
 import TextField from "@mui/material/TextField";
 import ContactIllu from "./assets/contactIllu.svg";
 
+const inputProperties = {
+  "& .MuiOutlinedInput-root": {
+    borderRadius: "6px",
+    // Remove ghost shadow by resetting root border
+    "& fieldset": {
+      borderColor: "black",
+      borderWidth: "1px",
+      backgroundColor: "white",
+    },
+    "&:hover fieldset": {
+      borderColor: "black",
+    },
+    "&.Mui-focused fieldset": {
+      borderColor: "black",
+    },
+  },
+};
+
 function CustomRing({ selected }: { selected: boolean }) {
   return (
     <Box
@@ -61,18 +79,7 @@ function InputForm() {
         <Typography variant="subtitle1" sx={{ mb: 1 }}>
           Name
         </Typography>
-        <TextField
-          label="Name"
-          variant="filled"
-          fullWidth
-          size="small"
-          sx={{
-            mb: 2,
-            backgroundColor: "white",
-            borderRadius: "10px",
-            border: "1px solid black",
-          }}
-        />
+        <TextField label="Name" fullWidth size="small" sx={inputProperties} />
 
         <Typography variant="subtitle1" sx={{ mb: 1 }}>
           Email
@@ -80,15 +87,9 @@ function InputForm() {
         <TextField
           required
           label="Emailed"
-          variant="filled"
           fullWidth
           size="small"
-          sx={{
-            mb: 2,
-            backgroundColor: "white",
-            borderRadius: "10px",
-            border: "1px solid black",
-          }}
+          sx={inputProperties}
         />
 
         <Typography variant="subtitle1" sx={{ mb: 1 }}>
@@ -100,10 +101,7 @@ function InputForm() {
           fullWidth
           size="medium"
           sx={{
-            mb: 2,
-            backgroundColor: "white",
-            borderRadius: "10px",
-            border: "1px solid black",
+            ...inputProperties,
             "& .MuiInputBase-root": {
               height: "150px",
             },
