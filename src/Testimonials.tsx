@@ -51,6 +51,7 @@ function TextMobileStepper() {
   return (
     <Box sx={{ flexGrow: 1, overflow: "hidden" }}>
       <Box
+        className="testimonial-bubbles-container"
         sx={{
           display: "flex",
           justifyContent: "center",
@@ -122,7 +123,7 @@ function TextMobileStepper() {
           maxWidth: "450px",
 
           margin: "auto",
-          paddingTop: "100px",
+          paddingTop: "75px",
         }}
       />
     </Box>
@@ -188,18 +189,18 @@ function Testimonials() {
         mainContent="Testimonials"
         secondaryContent="Hear from Our Satisfied Clients: Read Our Testimonials to Learn More about Our Digital Marketing Services"
       />
-      <div
-        style={{
+      <Box
+        sx={{
           backgroundColor: bubbleBgColor,
           display: "flex",
           justifyContent: "center", // center bubbles horizontally
           overflow: "hidden",
-          paddingTop: "80px",
+          py: "50px",
           borderRadius: "30px",
         }}
       >
         <TextMobileStepper />
-      </div>
+      </Box>
     </>
   );
 }
