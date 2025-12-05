@@ -3,6 +3,7 @@ import Box from "@mui/material/Box";
 import Typography from "@mui/material/Typography";
 import { Button } from "@mui/material";
 import React, { useState } from "react";
+import TextField from "@mui/material/TextField";
 
 function CustomRing({ selected }: { selected: boolean }) {
   return (
@@ -52,16 +53,91 @@ function ContactOption({ content }: { content?: string }) {
   );
 }
 
+function InputForm() {
+  return (
+    <Box>
+      <Box component="form" noValidate autoComplete="off">
+        <Typography variant="subtitle1" sx={{ mb: 1 }}>
+          Name
+        </Typography>
+        <TextField
+          label="Name"
+          variant="filled"
+          fullWidth
+          size="small"
+          sx={{
+            mb: 2,
+            backgroundColor: "white",
+            borderRadius: "10px",
+            border: "1px solid black",
+          }}
+        />
+
+        <Typography variant="subtitle1" sx={{ mb: 1 }}>
+          Email
+        </Typography>
+        <TextField
+          required
+          label="Emailed"
+          variant="filled"
+          fullWidth
+          size="small"
+          sx={{
+            mb: 2,
+            backgroundColor: "white",
+            borderRadius: "10px",
+            border: "1px solid black",
+          }}
+        />
+
+        <Typography variant="subtitle1" sx={{ mb: 1 }}>
+          Message
+        </Typography>
+        <TextField
+          required
+          label="Message"
+          fullWidth
+          size="medium"
+          sx={{
+            mb: 2,
+            backgroundColor: "white",
+            borderRadius: "10px",
+            border: "1px solid black",
+            "& .MuiInputBase-root": {
+              height: "150px",
+            },
+          }}
+        />
+      </Box>
+    </Box>
+  );
+}
+
 function ContactForm() {
   return (
-    <Box display="flex" flexDirection="column" border="1px solid black">
-      Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias ab officia
-      iusto at amet aspernatur! Nobis inventore ex velit architecto doloribus
-      ullam est, aliquam, saepe enim rerum, quasi quibusdam culpa.
+    <Box
+      display="flex"
+      flexDirection="column"
+      border="1px solid black"
+      gap="20px"
+    >
       <Box sx={{ display: "flex", justifyContent: "left", gap: "10px" }}>
         <ContactOption content="Say Hi" />
         <ContactOption content="Get a Quote" />
       </Box>
+      <InputForm />
+      <Button
+        variant="contained"
+        sx={{
+          textTransform: "none",
+          borderRadius: "10px",
+          backgroundColor: "black",
+          color: "white",
+          fontWeight: "normal",
+        }}
+      >
+        Send message
+      </Button>
     </Box>
   );
 }
