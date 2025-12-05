@@ -50,17 +50,31 @@ function TextMobileStepper() {
 
   return (
     <Box sx={{ flexGrow: 1, overflow: "hidden" }}>
-      <Box sx={{ display: "flex", justifyContent: "center", gap: 4 }}>
-        {activeStep == 0 ? null : (
-          <Box sx={{ width: "600px", flexShrink: 0 }}>
+      <Box
+        sx={{
+          display: "flex",
+          justifyContent: "center",
+          gap: 4,
+        }}
+      >
+        {activeStep == 0 ? (
+          <Box sx={{ width: "50%", flexShrink: 0 }} />
+        ) : (
+          <Box sx={{ width: "50%", flexShrink: 0 }}>
             <ContentBox content={testimonials[activeStep - 1].statement} />
           </Box>
         )}
-        <Box sx={{ width: "600px", flexShrink: 0 }}>
-          <ContentBox content={testimonials[activeStep].statement} />
+        <Box sx={{ width: "50%", flexShrink: 0 }}>
+          <ContentBox
+            content={testimonials[activeStep].statement}
+            author={testimonials[activeStep].author}
+            position={testimonials[activeStep].position}
+          />
         </Box>
-        {activeStep == maxSteps - 1 ? null : (
-          <Box sx={{ width: "600px", flexShrink: 0 }}>
+        {activeStep == maxSteps - 1 ? (
+          <Box sx={{ width: "50%", flexShrink: 0 }} />
+        ) : (
+          <Box sx={{ width: "50%", flexShrink: 0 }}>
             <ContentBox content={testimonials[activeStep + 1].statement} />
           </Box>
         )}
@@ -142,7 +156,7 @@ function ContentBox({
           "&::after": {
             content: '""',
             position: "absolute",
-            left: "12%", // move tail horizontally
+            left: "14%", // move tail horizontally
             bottom: "-21px", // push tail below bubble
             width: "40px",
             height: "40px",
@@ -155,7 +169,7 @@ function ContentBox({
       >
         <Typography variant="body1">{content}</Typography>
       </Box>
-      <Box sx={{ position: "relative", left: "-10%" }}>
+      <Box sx={{ position: "relative", left: "-8%" }}>
         <Typography variant="h6" fontWeight="bold" sx={{ color: "#B9FF66" }}>
           {author}
         </Typography>
@@ -179,8 +193,8 @@ function Testimonials() {
           backgroundColor: bubbleBgColor,
           display: "flex",
           justifyContent: "center", // center bubbles horizontally
-          padding: "60px",
           overflow: "hidden",
+          paddingTop: "80px",
           borderRadius: "30px",
         }}
       >
