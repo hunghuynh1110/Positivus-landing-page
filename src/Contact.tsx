@@ -27,7 +27,6 @@ function CustomRing({ selected }: { selected: boolean }) {
           height: 14,
           borderRadius: "50%",
           backgroundColor: selected ? "#B9FF66" : "white",
-          transition: "0.2s ease",
         }}
       />
     </Box>
@@ -117,13 +116,7 @@ function InputForm() {
 
 function ContactForm() {
   return (
-    <Box
-      display="flex"
-      flexDirection="column"
-      border="1px solid black"
-      gap="20px"
-      width="60%"
-    >
+    <Box display="flex" flexDirection="column" gap="20px" width="60%">
       <Box sx={{ display: "flex", justifyContent: "left", gap: "10px" }}>
         <ContactOption content="Say Hi" />
         <ContactOption content="Get a Quote" />
@@ -157,6 +150,7 @@ function Contact() {
         sx={{
           paddingLeft: "75px",
           paddingBottom: "60px",
+          paddingTop: "40px",
           backgroundColor: "#898989",
           borderRadius: "30px",
           position: "relative",
