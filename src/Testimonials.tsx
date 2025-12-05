@@ -7,7 +7,7 @@ import { Typography } from "@mui/material";
 import * as React from "react";
 import { useTheme } from "@mui/material/styles";
 
-const bubbleBgColor = "black";
+const bubbleBgColor = "#191A23";
 
 const testimonials = [
   {
@@ -49,12 +49,22 @@ function TextMobileStepper() {
   };
 
   return (
-    <Box sx={{ flexGrow: 1 }}>
-      <ContentBox
-        content={testimonials[activeStep].statement}
-        author={testimonials[activeStep].author}
-        position={testimonials[activeStep].position}
-      />
+    <Box sx={{ flexGrow: 1, overflow: "hidden" }}>
+      <Box sx={{ display: "flex", justifyContent: "center", gap: 4 }}>
+        {activeStep == 0 ? null : (
+          <Box sx={{ width: "600px", flexShrink: 0 }}>
+            <ContentBox content={testimonials[activeStep - 1].statement} />
+          </Box>
+        )}
+        <Box sx={{ width: "600px", flexShrink: 0 }}>
+          <ContentBox content={testimonials[activeStep].statement} />
+        </Box>
+        {activeStep == maxSteps - 1 ? null : (
+          <Box sx={{ width: "600px", flexShrink: 0 }}>
+            <ContentBox content={testimonials[activeStep + 1].statement} />
+          </Box>
+        )}
+      </Box>
 
       <MobileStepper
         variant="dots"
@@ -93,6 +103,12 @@ function TextMobileStepper() {
           backgroundColor: bubbleBgColor,
           "& .MuiMobileStepper-dot": { backgroundColor: "white" },
           "& .MuiMobileStepper-dotActive": { backgroundColor: "#B9FF66" },
+
+          width: "90%",
+          maxWidth: "450px",
+
+          margin: "auto",
+          paddingTop: "100px",
         }}
       />
     </Box>
@@ -116,11 +132,11 @@ function ContentBox({
         sx={{
           position: "relative",
           padding: "40px",
-          backgroundColor: "#111111", // bubble bg
+          backgroundColor: bubbleBgColor, // bubble bg
           border: "1px solid #B9FF66",
           borderRadius: "40px",
           color: "white",
-          maxWidth: "600px",
+          maxWidth: "500px",
           mb: "60px",
 
           "&::after": {
@@ -130,7 +146,7 @@ function ContentBox({
             bottom: "-21px", // push tail below bubble
             width: "40px",
             height: "40px",
-            backgroundColor: "#111111", // same as parent
+            backgroundColor: bubbleBgColor, // same as parent
             borderRight: "1px solid #B9FF66",
             borderBottom: "1px solid #B9FF66",
             transform: "rotate(45deg)",
@@ -139,7 +155,7 @@ function ContentBox({
       >
         <Typography variant="body1">{content}</Typography>
       </Box>
-      <Box sx={{ position: "relative", left: "-16%" }}>
+      <Box sx={{ position: "relative", left: "-10%" }}>
         <Typography variant="h6" fontWeight="bold" sx={{ color: "#B9FF66" }}>
           {author}
         </Typography>
