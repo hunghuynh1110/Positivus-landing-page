@@ -6,6 +6,10 @@ import { Button, Box } from "@mui/material";
 import { Typography } from "@mui/material";
 import * as React from "react";
 import { useTheme } from "@mui/material/styles";
+
+import StarInactive from "./assets/star.svg";
+import StarActive from "./assets/starActive.svg";
+
 const bubbleBgColor = "#191A23";
 
 const testimonials = [
@@ -34,6 +38,28 @@ const testimonials = [
       '4 "We have been working with Positivus for the past year and have seen a significant increase in website traffic and leads as a result of their efforts. The team is professional, responsive, and truly cares about the success of our business. We highly recommend Positivus to any company looking to grow their online presence."',
   },
 ];
+
+const CustomDot = ({
+  ownerState,
+  ...other
+}: {
+  ownerState: { dotActive?: boolean };
+}) => {
+  const isActive = Boolean(ownerState.dotActive);
+  return (
+    <img
+      src={isActive ? StarActive : StarInactive} // your images here
+      alt="step"
+      style={{
+        width: 16,
+        height: 16,
+        objectFit: "contain",
+        margin: "0 4px",
+      }}
+      {...other}
+    />
+  );
+};
 
 function TextMobileStepper() {
   const theme = useTheme();
@@ -80,56 +106,38 @@ function TextMobileStepper() {
         )}
       </Box>
 
-      <MobileStepper
-        variant="dots"
-        steps={maxSteps}
-        position="static"
-        activeStep={activeStep}
-        nextButton={
-          <Button
-            sx={{ color: "white" }}
-            size="large"
-            onClick={handleNext}
-            disabled={activeStep == maxSteps - 1}
-          >
-            {theme.direction === "rtl" ? (
-              <KeyboardArrowLeft sx={{ fontSize: 40 }} />
-            ) : (
-              <KeyboardArrowRight sx={{ fontSize: 40 }} />
-            )}
-          </Button>
-        }
-        backButton={
-          <Button
-            sx={{ color: "white" }}
-            size="large"
-            onClick={handleBack}
-            disabled={activeStep === 0}
-          >
-            {theme.direction === "rtl" ? (
-              <KeyboardArrowRight sx={{ fontSize: 40 }} />
-            ) : (
-              <KeyboardArrowLeft sx={{ fontSize: 40 }} />
-            )}
-          </Button>
-        }
+      <Box
         sx={{
-          backgroundColor: bubbleBgColor,
-          height: 60,
-          "& .MuiMobileStepper-dot": {
-            width: 10,
-            height: 10,
-            backgroundColor: "white",
-          },
-          "& .MuiMobileStepper-dotActive": { backgroundColor: "#B9FF66" },
-
-          width: "90%",
-          maxWidth: "450px",
-
-          margin: "auto",
-          paddingTop: "75px",
+          display: "flex",
+          justifyContent: "space-between",
+          gap: 2,
+          alignItems: "center",
+          paddingTop: 4,
+          width: "50%",
+          margin: "0 auto",
         }}
-      />
+      >
+        <Button onClick={handleBack} disabled={activeStep === 0}>
+          <KeyboardArrowLeft sx={{ fontSize: 32, color: "white" }} />
+        </Button>
+        <Box sx={{ gap: 2, display: "flex" }}>
+          {testimonials.map((_, idx) => (
+            <img
+              key={idx}
+              src={idx === activeStep ? StarActive : StarInactive}
+              alt={`step ${idx + 1}`}
+              style={{
+                width: 16,
+                height: 16,
+              }}
+            />
+          ))}
+        </Box>
+
+        <Button onClick={handleNext} disabled={activeStep === maxSteps - 1}>
+          <KeyboardArrowRight sx={{ fontSize: 32, color: "white" }} />
+        </Button>
+      </Box>
     </Box>
   );
 }
