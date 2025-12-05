@@ -4,6 +4,7 @@ import Typography from "@mui/material/Typography";
 import { Button } from "@mui/material";
 import React, { useState } from "react";
 import TextField from "@mui/material/TextField";
+import ContactIllu from "./assets/contactIllu.svg";
 
 function CustomRing({ selected }: { selected: boolean }) {
   return (
@@ -14,7 +15,7 @@ function CustomRing({ selected }: { selected: boolean }) {
         border: "1px solid black",
         width: "23px",
         height: "23px",
-        minWidth: "23px",
+        minW: "23px",
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
@@ -158,9 +159,35 @@ function Contact() {
           paddingBottom: "60px",
           backgroundColor: "#898989",
           borderRadius: "30px",
+          position: "relative",
+          overflow: "hidden",
         }}
       >
-        <ContactForm />
+        <Box
+          component="img"
+          src={ContactIllu}
+          alt="Contact Illustration"
+          sx={{
+            position: "absolute",
+            left: "100%",
+            top: "50%",
+            transform: "translate(-50%, -50%)",
+
+            width: "600px",
+            height: "auto",
+            zIndex: 0,
+            pointerEvents: "none",
+          }}
+        />
+
+        <Box
+          sx={{
+            position: "relative",
+            zIndex: 1,
+          }}
+        >
+          <ContactForm />
+        </Box>
       </Box>
     </Box>
   );
