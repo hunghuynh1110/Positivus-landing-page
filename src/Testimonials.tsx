@@ -1,11 +1,9 @@
 import OpeningQuote from "./OpeningQuote";
-import MobileStepper from "@mui/material/MobileStepper";
 
 import { KeyboardArrowLeft, KeyboardArrowRight } from "@mui/icons-material";
 import { Button, Box } from "@mui/material";
 import { Typography } from "@mui/material";
 import * as React from "react";
-import { useTheme } from "@mui/material/styles";
 
 import StarInactive from "./assets/star.svg";
 import StarActive from "./assets/starActive.svg";
@@ -39,30 +37,7 @@ const testimonials = [
   },
 ];
 
-const CustomDot = ({
-  ownerState,
-  ...other
-}: {
-  ownerState: { dotActive?: boolean };
-}) => {
-  const isActive = Boolean(ownerState.dotActive);
-  return (
-    <img
-      src={isActive ? StarActive : StarInactive} // your images here
-      alt="step"
-      style={{
-        width: 16,
-        height: 16,
-        objectFit: "contain",
-        margin: "0 4px",
-      }}
-      {...other}
-    />
-  );
-};
-
 function TextMobileStepper() {
-  const theme = useTheme();
   const [activeStep, setActiveStep] = React.useState(0);
   const maxSteps = testimonials.length;
 
@@ -107,6 +82,7 @@ function TextMobileStepper() {
       </Box>
 
       <Box
+        className="CustomMobileStepper"
         sx={{
           display: "flex",
           justifyContent: "space-between",
