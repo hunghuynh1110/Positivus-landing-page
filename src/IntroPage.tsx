@@ -36,16 +36,16 @@ function Navbar() {
           <Button color="inherit" sx={{ textTransform: "none" }} href="test">
             About us
           </Button>
-          <Button color="inherit" sx={{ textTransform: "none" }}>
+          <Button color="inherit" sx={{ textTransform: "none" }} href="test">
             Services
           </Button>
-          <Button color="inherit" sx={{ textTransform: "none" }}>
+          <Button color="inherit" sx={{ textTransform: "none" }} href="test">
             Use Cases
           </Button>
-          <Button color="inherit" sx={{ textTransform: "none" }}>
+          <Button color="inherit" sx={{ textTransform: "none" }} href="test">
             Pricing
           </Button>
-          <Button color="inherit" sx={{ textTransform: "none" }}>
+          <Button color="inherit" sx={{ textTransform: "none" }} href="test">
             Blog
           </Button>
           <Button
@@ -76,7 +76,7 @@ export function HeaderBlock({
   return (
     <Grid container alignItems="center" spacing={4}>
       <Grid size={6} display="flex" flexDirection="column" gap={3}>
-        <Typography variant="h5">{mainContent}</Typography>
+        <Typography variant="h4">{mainContent}</Typography>
 
         <Typography variant="body1" sx={{ mb: 3 }}>
           {secondaryContent}
