@@ -110,11 +110,15 @@ function FooterTop() {
 }
 function ContactFooter() {
   return (
-    <Box sx={{ display: "flex", my: "20px" }}>
-      <Box
-        className="Contact info"
-        sx={{ width: "60%", color: "white", flexGrow: 1 }}
-      >
+    <Box
+      sx={{
+        display: "flex",
+        my: "20px",
+        gap: 3,
+        justifyContent: "space-between",
+      }}
+    >
+      <Box className="Contact info" sx={{ color: "white", flexGrow: 1 }}>
         <Typography
           sx={{
             backgroundColor: "#B9FF66",
@@ -153,7 +157,6 @@ function ContactFooter() {
           px: "30px",
           borderRadius: "12px",
           gap: 2,
-          width: "60%",
           flexGrow: 1,
         }}
       >
@@ -212,7 +215,8 @@ function Footer() {
         paddingBottom: "30px",
         paddingLeft: "40px",
         paddingRight: "40px",
-        borderRadius: "20px",
+        borderTopLeftRadius: "20px",
+        borderTopRightRadius: "20px",
       }}
     >
       <Box>
