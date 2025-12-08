@@ -2,13 +2,14 @@ import OpeningQuote from "./OpeningQuote";
 import Box from "@mui/material/Box";
 import Typography from "@mui/material/Typography";
 import { Button } from "@mui/material";
-import React, { useState } from "react";
+import { useState } from "react";
 import TextField from "@mui/material/TextField";
 import ContactIllu from "./assets/contactIllu.svg";
 
 const inputProperties = {
   "& .MuiOutlinedInput-root": {
-    borderRadius: "6px",
+    borderRadius: "10px",
+
     // Remove ghost shadow by resetting root border
     "& fieldset": {
       borderColor: "black",
@@ -75,38 +76,49 @@ function ContactOption({ content }: { content?: string }) {
 function InputForm() {
   return (
     <Box>
-      <Box component="form" noValidate autoComplete="off">
-        <Typography variant="subtitle1" sx={{ mb: 1 }}>
-          Name
-        </Typography>
-        <TextField label="Name" fullWidth size="small" sx={inputProperties} />
+      <Box
+        component="form"
+        noValidate
+        autoComplete="off"
+        sx={{ display: "flex", flexDirection: "column", gap: "20px" }}
+      >
+        <Box>
+          <Typography variant="subtitle1" sx={{ mb: 1 }}>
+            Name
+          </Typography>
+          <TextField label="Name" fullWidth size="small" sx={inputProperties} />
+        </Box>
 
-        <Typography variant="subtitle1" sx={{ mb: 1 }}>
-          Email
-        </Typography>
-        <TextField
-          required
-          label="Emailed"
-          fullWidth
-          size="small"
-          sx={inputProperties}
-        />
+        <Box>
+          <Typography variant="subtitle1" sx={{ mb: 1 }}>
+            Email
+          </Typography>
+          <TextField
+            required
+            label="Emailed"
+            fullWidth
+            size="small"
+            sx={inputProperties}
+          />
+        </Box>
 
-        <Typography variant="subtitle1" sx={{ mb: 1 }}>
-          Message
-        </Typography>
-        <TextField
-          required
-          label="Message"
-          fullWidth
-          size="medium"
-          sx={{
-            ...inputProperties,
-            "& .MuiInputBase-root": {
-              height: "150px",
-            },
-          }}
-        />
+        <Box>
+          <Typography variant="subtitle1" sx={{ mb: 1 }}>
+            Message
+          </Typography>
+          <TextField
+            required
+            label="Message"
+            fullWidth
+            size="medium"
+            sx={{
+              ...inputProperties,
+              "& .MuiInputBase-root": {
+                height: "150px",
+              },
+            }}
+          />
+        </Box>
       </Box>
     </Box>
   );
