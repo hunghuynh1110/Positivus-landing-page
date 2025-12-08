@@ -17,7 +17,50 @@ const logos = [
   { src: zoom, alt: "Zoom" },
 ];
 
+export function Logopart() {
+  return (
+    <>
+      <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
+        <img src={logo} alt="Logo" width={28} height={28} />
+        <Typography variant="h5" fontWeight="bold">
+          Positivus
+        </Typography>
+      </Box>
+    </>
+  );
+}
+
+type PagesSelectorProps = {
+  format?: React.CSSProperties;
+};
+
+export function PagesSelector({ format }: PagesSelectorProps) {
+  return (
+    <>
+      <Button color="inherit" sx={format} href="test">
+        About us
+      </Button>
+      <Button color="inherit" sx={format} href="test">
+        Services
+      </Button>
+      <Button color="inherit" sx={format} href="test">
+        Use Cases
+      </Button>
+      <Button color="inherit" sx={format} href="test">
+        Pricing
+      </Button>
+      <Button color="inherit" sx={format} href="test">
+        Blog
+      </Button>
+    </>
+  );
+}
+
 function Navbar() {
+  const footerLinksFormat = {
+    textTransform: "none",
+    fontweight: "normal",
+  };
   return (
     <AppBar
       position="static"
@@ -25,29 +68,10 @@ function Navbar() {
       sx={{ background: "#fff", color: "#000" }}
     >
       <Toolbar sx={{ justifyContent: "space-between" }} disableGutters>
-        <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
-          <img src={logo} alt="Logo" width={28} height={28} />
-          <Typography variant="h6" fontWeight="bold">
-            Positivus
-          </Typography>
-        </Box>
+        <Logopart />
 
         <Box sx={{ display: "flex", gap: 2 }}>
-          <Button color="inherit" sx={{ textTransform: "none" }} href="test">
-            About us
-          </Button>
-          <Button color="inherit" sx={{ textTransform: "none" }} href="test">
-            Services
-          </Button>
-          <Button color="inherit" sx={{ textTransform: "none" }} href="test">
-            Use Cases
-          </Button>
-          <Button color="inherit" sx={{ textTransform: "none" }} href="test">
-            Pricing
-          </Button>
-          <Button color="inherit" sx={{ textTransform: "none" }} href="test">
-            Blog
-          </Button>
+          <PagesSelector format={footerLinksFormat} />
           <Button
             variant="outlined"
             sx={{ color: "black", borderColor: "black", textTransform: "none" }}

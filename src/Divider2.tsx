@@ -10,7 +10,6 @@ export default function Divider2({
 }) {
   return (
     <Divider
-      variant="middle"
       orientation={orientation}
       flexItem={orientation === "vertical"}
       sx={{
