@@ -1,5 +1,5 @@
 import Box from "@mui/material/Box";
-import { Avatar, TextField } from "@mui/material";
+import { Avatar } from "@mui/material";
 import logo from "./assets/positivusLogoWhite.svg";
 import { Typography } from "@mui/material";
 import { AppBar, Toolbar, Button } from "@mui/material";
@@ -10,36 +10,9 @@ import { IconButton } from "@mui/material";
 import Divider2 from "./Divider2";
 import Link from "@mui/material/Link";
 import { useMediaQuery } from "@mui/material";
+import { TextareaAutosize } from "@mui/material";
 
 import { PagesSelector } from "./IntroPage";
-
-const inputProperties = {
-  "& .MuiOutlinedInput-root": {
-    borderRadius: "8px",
-    "& fieldset": {
-      borderColor: "white",
-      borderWidth: "1px",
-      backgroundColor: "#292A32",
-      color: "white",
-    },
-    "&:hover fieldset": {
-      borderColor: "black",
-    },
-    "&.Mui-focused fieldset": {
-      borderColor: "black",
-    },
-  },
-  "& .MuiInputLabel-root": {
-    color: "white",
-    paddingLeft: "10px",
-  },
-  "& .MuiInputLabel-root.Mui-focused": {
-    color: "white",
-  },
-  "& .MuiInputBase-root": {
-    height: "150px",
-  },
-};
 
 const footerLinksFormat = {
   textTransform: "none",
@@ -148,16 +121,19 @@ function ContactFooter() {
           flexGrow: 1,
         }}
       >
-        <TextField
-          label="Email"
-          variant="outlined"
-          size="medium"
-          sx={{
-            ...inputProperties,
-            width: "60%",
-            "& .MuiInputBase-root": {
-              height: "35%",
-            },
+        <TextareaAutosize
+          required
+          minRows={2}
+          placeholder="Email*"
+          style={{
+            width: "100%",
+            borderRadius: "10px",
+            border: "1px solid white",
+            padding: "10px",
+            fontSize: "16px",
+            resize: "vertical",
+            backgroundColor: "transparent",
+            color: "white",
           }}
         />
         <Button
