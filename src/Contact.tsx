@@ -71,6 +71,7 @@ function InputForm() {
           Name
         </Typography>
         <TextareaAutosize
+          name="Name block"
           minRows={1}
           placeholder="Name"
           style={{
@@ -89,6 +90,7 @@ function InputForm() {
           Email*
         </Typography>
         <TextareaAutosize
+          name="Email block"
           required
           minRows={1}
           placeholder="Email*"
@@ -108,6 +110,7 @@ function InputForm() {
           Message*
         </Typography>
         <TextareaAutosize
+          name="Message block"
           required
           minRows={5}
           placeholder="Message*"

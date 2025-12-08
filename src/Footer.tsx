@@ -122,6 +122,7 @@ function ContactFooter() {
         }}
       >
         <TextareaAutosize
+          name="Email footer block"
           required
           minRows={2}
           placeholder="Email*"
