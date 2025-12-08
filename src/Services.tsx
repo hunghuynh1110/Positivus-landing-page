@@ -117,7 +117,6 @@ function IlluCard({
                 fontSize: 16,
                 verticalAlign: "middle",
                 mr: 0.5,
-                border: 2,
                 borderRadius: "50%",
                 backgroundColor: cardStyle[style!].arrowBackground,
                 color: cardStyle[style!].arrowColor,
