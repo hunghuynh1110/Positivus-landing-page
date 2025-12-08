@@ -3,29 +3,9 @@ import Box from "@mui/material/Box";
 import Typography from "@mui/material/Typography";
 import { Button } from "@mui/material";
 import { useState } from "react";
-import TextField from "@mui/material/TextField";
 import ContactIllu from "./assets/contactIllu.svg";
-
+import { TextareaAutosize } from "@mui/material";
 import InputFileUpload from "./UploadFileButton";
-
-const inputProperties = {
-  "& .MuiOutlinedInput-root": {
-    borderRadius: "10px",
-    backgroundcolor: "white",
-
-    "& fieldset": {
-      borderColor: "black",
-      borderWidth: "1px",
-    },
-
-    "&.Mui-focused fieldset": {
-      borderColor: "black",
-    },
-  },
-  "& .MuiInputBase-root": {
-    backgroundColor: "white",
-  },
-};
 
 function CustomRing({ selected }: { selected?: boolean }) {
   return (
@@ -90,14 +70,17 @@ function InputForm() {
         <Typography variant="subtitle1" sx={{ mb: 1 }}>
           Name
         </Typography>
-        <TextField
+        <TextareaAutosize
+          minRows={1}
           placeholder="Name"
-          fullWidth
-          size="small"
-          slotProps={{
-            inputLabel: { shrink: false },
+          style={{
+            width: "100%",
+            borderRadius: "10px",
+            border: "1px solid black",
+            padding: "10px",
+            fontSize: "16px",
+            resize: "vertical",
           }}
-          sx={inputProperties}
         />
       </Box>
 
@@ -105,15 +88,18 @@ function InputForm() {
         <Typography variant="subtitle1" sx={{ mb: 1 }}>
           Email*
         </Typography>
-        <TextField
+        <TextareaAutosize
           required
+          minRows={1}
           placeholder="Email*"
-          fullWidth
-          size="small"
-          slotProps={{
-            inputLabel: { shrink: false },
+          style={{
+            width: "100%",
+            borderRadius: "10px",
+            border: "1px solid black",
+            padding: "10px",
+            fontSize: "16px",
+            resize: "vertical",
           }}
-          sx={inputProperties}
         />
       </Box>
 
@@ -121,20 +107,17 @@ function InputForm() {
         <Typography variant="subtitle1" sx={{ mb: 1 }}>
           Message*
         </Typography>
-        <TextField
+        <TextareaAutosize
           required
+          minRows={5}
           placeholder="Message*"
-          fullWidth
-          size="medium"
-          slotProps={{
-            inputLabel: { shrink: false },
-          }}
-          sx={{
-            ...inputProperties,
-            "& .MuiInputBase-root": {
-              height: "150px",
-              backgroundColor: "white",
-            },
+          style={{
+            width: "100%",
+            borderRadius: "10px",
+            border: "1px solid black",
+            padding: "10px",
+            fontSize: "16px",
+            resize: "vertical",
           }}
         />
       </Box>
