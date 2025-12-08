@@ -1,7 +1,8 @@
-import { Box, Typography, Divider } from "@mui/material";
+import { Box, Typography } from "@mui/material";
 import OpeningQuote from "./OpeningQuote";
 import ArrowOutwardIcon from "@mui/icons-material/ArrowOutward";
 import React from "react";
+import Divider2 from "./Divider2";
 const casesContent = [
   {
     content:
@@ -45,21 +46,19 @@ function CaseStudies() {
                 display: "flex",
                 flexDirection: "column",
                 gap: 2,
-                fontSize: 18,
               }}
             >
-              {caseItem.content}
+              <Typography variant="body2">{caseItem.content}</Typography>
 
               <Typography
-                variant="inherit"
+                variant="body1"
                 component="a"
+                href="link"
                 sx={{
-                  fontSize: 20,
                   color: "#B9FF66",
                   cursor: "pointer",
                   textDecoration: "none",
                 }}
-                href="link"
               >
                 Learn more
                 <ArrowOutwardIcon
@@ -73,17 +72,7 @@ function CaseStudies() {
             </Box>
 
             {index < casesContent.length - 1 && (
-              <Divider
-                orientation="vertical"
-                flexItem
-                sx={{
-                  borderWidth: 1,
-                  borderColor: "white",
-                  mx: 3,
-                  marginLeft: "64px",
-                  marginRight: "64px",
-                }}
-              />
+              <Divider2 orientation="vertical" color="white" spacing="64px" />
             )}
           </React.Fragment>
         ))}
