@@ -9,6 +9,7 @@ import FacebookIcon from "./assets/logotypes/FacebookIcon.svg";
 import { IconButton } from "@mui/material";
 import Divider2 from "./Divider2";
 import Link from "@mui/material/Link";
+import { useMediaQuery } from "@mui/material";
 
 import { PagesSelector } from "./IntroPage";
 
@@ -27,18 +28,16 @@ const inputProperties = {
     "&.Mui-focused fieldset": {
       borderColor: "black",
     },
-    "& .MuiInputBase-input::placeholder": {
-      color: "white",
-    },
   },
-
-  // 🔥 Add this part to make the label white
   "& .MuiInputLabel-root": {
     color: "white",
     paddingLeft: "10px",
   },
   "& .MuiInputLabel-root.Mui-focused": {
     color: "white",
+  },
+  "& .MuiInputBase-root": {
+    height: "150px",
   },
 };
 
@@ -96,6 +95,7 @@ function FooterTop() {
   );
 }
 function ContactFooter() {
+  const isWide = useMediaQuery("(min-width:1000px)");
   return (
     <Box
       sx={{
@@ -140,6 +140,7 @@ function ContactFooter() {
           display: "flex",
           flexDirection: "horizontal",
           alignItems: "center",
+          justifyContent: "space-around",
           backgroundColor: "#292A32",
           px: "30px",
           borderRadius: "12px",
@@ -153,6 +154,10 @@ function ContactFooter() {
           size="medium"
           sx={{
             ...inputProperties,
+            width: "60%",
+            "& .MuiInputBase-root": {
+              height: "35%",
+            },
           }}
         />
         <Button
@@ -167,7 +172,7 @@ function ContactFooter() {
             height: "35%",
           }}
         >
-          Subscribe to news
+          {isWide ? "Subscribe to news" : "Subscribe"}
         </Button>
       </Box>
     </Box>
