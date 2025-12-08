@@ -25,7 +25,7 @@ const inputProperties = {
   },
 };
 
-function CustomRing({ selected }: { selected: boolean }) {
+function CustomRing({ selected }: { selected?: boolean }) {
   return (
     <Box
       sx={{
@@ -52,19 +52,22 @@ function CustomRing({ selected }: { selected: boolean }) {
   );
 }
 
-function ContactOption({ content }: { content?: string }) {
-  const [option, setOption] = useState(false);
-  function handleOptionChange(value: boolean) {
-    setOption(!value);
-  }
-
+function ContactOption({
+  content,
+  selected,
+  onClick,
+}: {
+  content?: string;
+  selected?: boolean;
+  onClick?: () => void;
+}) {
   return (
     <Box>
       <Button
-        onClick={() => handleOptionChange(option)}
+        onClick={onClick}
         sx={{ display: "flex", alignItems: "center", gap: "10px" }}
       >
-        <CustomRing selected={option} />
+        <CustomRing selected={selected} />
         <Typography textTransform="none" color="black">
           {content}
         </Typography>
@@ -91,11 +94,11 @@ function InputForm() {
 
         <Box>
           <Typography variant="subtitle1" sx={{ mb: 1 }}>
-            Email
+            Email*
           </Typography>
           <TextField
             required
-            label="Emailed"
+            label="Email"
             fullWidth
             size="small"
             sx={inputProperties}
@@ -104,7 +107,7 @@ function InputForm() {
 
         <Box>
           <Typography variant="subtitle1" sx={{ mb: 1 }}>
-            Message
+            Message*
           </Typography>
           <TextField
             required
@@ -125,11 +128,24 @@ function InputForm() {
 }
 
 function ContactForm() {
+  const [option, setOption] = useState<"sayHi" | "getQuote">("sayHi");
+  function handleOptionChange(selectedOption: "sayHi" | "getQuote") {
+    setOption(selectedOption);
+  }
+
   return (
     <Box display="flex" flexDirection="column" gap="20px" width="60%">
       <Box sx={{ display: "flex", justifyContent: "left", gap: "10px" }}>
-        <ContactOption content="Say Hi" />
-        <ContactOption content="Get a Quote" />
+        <ContactOption
+          content="Say Hi"
+          selected={option === "sayHi"}
+          onClick={() => handleOptionChange("sayHi")}
+        />
+        <ContactOption
+          content="Get a quote"
+          selected={option === "getQuote"}
+          onClick={() => handleOptionChange("getQuote")}
+        />
       </Box>
       <InputForm />
       <Button
