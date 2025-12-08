@@ -22,7 +22,7 @@ export function Logopart() {
     <>
       <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
         <img src={logo} alt="Logo" width={28} height={28} />
-        <Typography variant="h6" fontWeight="bold">
+        <Typography variant="h5" fontWeight="bold">
           Positivus
         </Typography>
       </Box>
