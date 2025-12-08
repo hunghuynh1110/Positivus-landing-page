@@ -149,7 +149,7 @@ function Contact() {
           paddingLeft: "75px",
           paddingBottom: "60px",
           paddingTop: "40px",
-          backgroundColor: "#898989",
+          backgroundColor: "#F3F3F3",
           borderRadius: "30px",
           position: "relative",
           overflow: "hidden",
