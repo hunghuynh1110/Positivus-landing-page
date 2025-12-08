@@ -24,7 +24,7 @@ function Navbar() {
       elevation={0}
       sx={{ background: "#fff", color: "#000" }}
     >
-      <Toolbar sx={{ justifyContent: "space-between" }}>
+      <Toolbar sx={{ justifyContent: "space-between" }} disableGutters>
         <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
           <img src={logo} alt="Logo" width={28} height={28} />
           <Typography variant="h6" fontWeight="bold">
@@ -33,11 +33,21 @@ function Navbar() {
         </Box>
 
         <Box sx={{ display: "flex", gap: 2 }}>
-          <Button color="inherit">About us</Button>
-          <Button color="inherit">Services</Button>
-          <Button color="inherit">Use Cases</Button>
-          <Button color="inherit">Pricing</Button>
-          <Button color="inherit">Blog</Button>
+          <Button color="inherit" sx={{ textTransform: "none" }} href="test">
+            About us
+          </Button>
+          <Button color="inherit" sx={{ textTransform: "none" }}>
+            Services
+          </Button>
+          <Button color="inherit" sx={{ textTransform: "none" }}>
+            Use Cases
+          </Button>
+          <Button color="inherit" sx={{ textTransform: "none" }}>
+            Pricing
+          </Button>
+          <Button color="inherit" sx={{ textTransform: "none" }}>
+            Blog
+          </Button>
           <Button
             variant="outlined"
             sx={{ color: "black", borderColor: "black", textTransform: "none" }}
@@ -66,9 +76,7 @@ export function HeaderBlock({
   return (
     <Grid container alignItems="center" spacing={4}>
       <Grid size={6} display="flex" flexDirection="column" gap={3}>
-        <Typography variant="h3" fontWeight="bold">
-          {mainContent}
-        </Typography>
+        <Typography variant="h5">{mainContent}</Typography>
 
         <Typography variant="body1" sx={{ mb: 3 }}>
           {secondaryContent}
@@ -79,11 +87,13 @@ export function HeaderBlock({
           size="medium"
           sx={{
             color: "white",
-            borderColor: "black",
             backgroundColor: "black",
             wordfont: "normal",
             textTransform: "none",
             width: "fit-content",
+            fontWeight: "normal",
+            borderRadius: "11px",
+            padding: "15px 30px",
           }}
         >
           {buttonContent}
