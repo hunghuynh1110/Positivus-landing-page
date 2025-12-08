@@ -178,7 +178,7 @@ function Footer() {
     <Box
       sx={{
         marginTop: 8,
-        backgroundColor: "black",
+        backgroundColor: "#191A23",
         padding: " 30px 40px",
         borderTopLeftRadius: "20px",
         borderTopRightRadius: "20px",
