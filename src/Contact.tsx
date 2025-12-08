@@ -6,6 +6,8 @@ import { useState } from "react";
 import TextField from "@mui/material/TextField";
 import ContactIllu from "./assets/contactIllu.svg";
 
+import InputFileUpload from "./UploadFileButton";
+
 const inputProperties = {
   "& .MuiOutlinedInput-root": {
     borderRadius: "10px",
@@ -78,51 +80,50 @@ function ContactOption({
 
 function InputForm() {
   return (
-    <Box>
-      <Box
-        component="form"
-        noValidate
-        autoComplete="off"
-        sx={{ display: "flex", flexDirection: "column", gap: "20px" }}
-      >
-        <Box>
-          <Typography variant="subtitle1" sx={{ mb: 1 }}>
-            Name
-          </Typography>
-          <TextField label="Name" fullWidth size="small" sx={inputProperties} />
-        </Box>
-
-        <Box>
-          <Typography variant="subtitle1" sx={{ mb: 1 }}>
-            Email*
-          </Typography>
-          <TextField
-            required
-            label="Email"
-            fullWidth
-            size="small"
-            sx={inputProperties}
-          />
-        </Box>
-
-        <Box>
-          <Typography variant="subtitle1" sx={{ mb: 1 }}>
-            Message*
-          </Typography>
-          <TextField
-            required
-            label="Message"
-            fullWidth
-            size="medium"
-            sx={{
-              ...inputProperties,
-              "& .MuiInputBase-root": {
-                height: "150px",
-              },
-            }}
-          />
-        </Box>
+    <Box
+      component="form"
+      noValidate
+      autoComplete="off"
+      sx={{ display: "flex", flexDirection: "column", gap: "20px" }}
+    >
+      <Box>
+        <Typography variant="subtitle1" sx={{ mb: 1 }}>
+          Name
+        </Typography>
+        <TextField label="Name" fullWidth size="small" sx={inputProperties} />
       </Box>
+
+      <Box>
+        <Typography variant="subtitle1" sx={{ mb: 1 }}>
+          Email*
+        </Typography>
+        <TextField
+          required
+          label="Email"
+          fullWidth
+          size="small"
+          sx={inputProperties}
+        />
+      </Box>
+
+      <Box>
+        <Typography variant="subtitle1" sx={{ mb: 1 }}>
+          Message*
+        </Typography>
+        <TextField
+          required
+          label="Message"
+          fullWidth
+          size="medium"
+          sx={{
+            ...inputProperties,
+            "& .MuiInputBase-root": {
+              height: "150px",
+            },
+          }}
+        />
+      </Box>
+      <InputFileUpload />
     </Box>
   );
 }
