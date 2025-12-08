@@ -1,8 +1,8 @@
 import { Box, Typography } from "@mui/material";
-import OpeningQuote from "./OpeningQuote";
+import OpeningQuote from "../OpeningQuote";
 import ArrowOutwardIcon from "@mui/icons-material/ArrowOutward";
 import React from "react";
-import Divider2 from "./Divider2";
+import Divider2 from "../Divider2";
 const casesContent = [
   {
     content:

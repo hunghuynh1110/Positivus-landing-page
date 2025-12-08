@@ -1,14 +1,13 @@
 import Box from "@mui/material/Box";
 import { Avatar, TextField } from "@mui/material";
-import logo from "./assets/positivusLogoWhite.svg";
+import logo from "../assets/positivusLogoWhite.svg";
 import { Typography } from "@mui/material";
 import { AppBar, Toolbar, Button } from "@mui/material";
-import OpeningQuote from "./OpeningQuote";
-import TwitterIcon from "./assets/logotypes/TwitterIcon.png";
-import LinkedInIcon from "./assets/logotypes/LinkedInIcon.svg";
-import FacebookIcon from "./assets/logotypes/FacebookIcon.svg";
+import TwitterIcon from "../assets/logotypes/TwitterIcon.png";
+import LinkedInIcon from "../assets/logotypes/LinkedInIcon.svg";
+import FacebookIcon from "../assets/logotypes/FacebookIcon.svg";
 import { IconButton } from "@mui/material";
-import Divider2 from "./Divider2";
+import Divider2 from "../Divider2";
 import Link from "@mui/material/Link";
 
 const inputProperties = {

@@ -1,11 +1,11 @@
-import amazon from "./assets/logotypes/amazon.svg";
-import dribbble from "./assets/logotypes/dribbble.svg";
-import hubspot from "./assets/logotypes/hubspot.svg";
-import netflix from "./assets/logotypes/netflix.svg";
-import notion from "./assets/logotypes/notion.svg";
-import zoom from "./assets/logotypes/zoom.svg";
-import speaker from "./assets/speakerIntro.svg";
-import logo from "./assets/positivusLogo.svg";
+import amazon from "../assets/logotypes/amazon.svg";
+import dribbble from "../assets/logotypes/dribbble.svg";
+import hubspot from "../assets/logotypes/hubspot.svg";
+import netflix from "../assets/logotypes/netflix.svg";
+import notion from "../assets/logotypes/notion.svg";
+import zoom from "../assets/logotypes/zoom.svg";
+import speaker from "../assets/speakerIntro.svg";
+import logo from "../assets/positivusLogo.svg";
 import { Grid, AppBar, Toolbar, Box, Button, Typography } from "@mui/material";
 
 const logos = [
@@ -17,7 +17,11 @@ const logos = [
   { src: zoom, alt: "Zoom" },
 ];
 
-function Navbar() {
+export function Navbar({
+  currentPage,
+}: {
+  currentPage?: "about" | "services" | "usecase" | "pricing" | "blog";
+}) {
   return (
     <AppBar
       position="static"
@@ -33,24 +37,64 @@ function Navbar() {
         </Box>
 
         <Box sx={{ display: "flex", gap: 2 }}>
-          <Button color="inherit" sx={{ textTransform: "none" }} href="test">
+          <Button
+            color="inherit"
+            sx={{
+              textTransform: "none",
+              backgroundColor:
+                currentPage === "about" ? "#B9FF66" : "transparent",
+            }}
+            href="test"
+          >
             About us
           </Button>
-          <Button color="inherit" sx={{ textTransform: "none" }}>
+          <Button
+            color="inherit"
+            sx={{
+              textTransform: "none",
+              backgroundColor:
+                currentPage === "services" ? "#B9FF66" : "transparent",
+            }}
+          >
             Services
           </Button>
-          <Button color="inherit" sx={{ textTransform: "none" }}>
+          <Button
+            color="inherit"
+            sx={{
+              textTransform: "none",
+              backgroundColor:
+                currentPage === "usecase" ? "#B9FF66" : "transparent",
+            }}
+          >
             Use Cases
           </Button>
-          <Button color="inherit" sx={{ textTransform: "none" }}>
+          <Button
+            color="inherit"
+            sx={{
+              textTransform: "none",
+              backgroundColor:
+                currentPage === "pricing" ? "#B9FF66" : "transparent",
+            }}
+          >
             Pricing
           </Button>
-          <Button color="inherit" sx={{ textTransform: "none" }}>
+          <Button
+            color="inherit"
+            sx={{
+              textTransform: "none",
+              backgroundColor:
+                currentPage === "blog" ? "#B9FF66" : "transparent",
+            }}
+          >
             Blog
           </Button>
           <Button
             variant="outlined"
-            sx={{ color: "black", borderColor: "black", textTransform: "none" }}
+            sx={{
+              color: "black",
+              borderColor: "black",
+              textTransform: "none",
+            }}
           >
             Request a quote
           </Button>

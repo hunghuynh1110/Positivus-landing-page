@@ -1,10 +1,10 @@
-import OpeningQuote from "./OpeningQuote";
+import OpeningQuote from "../OpeningQuote";
 import Box from "@mui/material/Box";
 import Typography from "@mui/material/Typography";
 import { Button } from "@mui/material";
-import React, { useState } from "react";
+import { useState } from "react";
 import TextField from "@mui/material/TextField";
-import ContactIllu from "./assets/contactIllu.svg";
+import ContactIllu from "../assets/contactIllu.svg";
 
 const inputProperties = {
   "& .MuiOutlinedInput-root": {

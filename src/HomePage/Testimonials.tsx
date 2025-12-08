@@ -1,12 +1,12 @@
-import OpeningQuote from "./OpeningQuote";
+import OpeningQuote from "../OpeningQuote";
 
 import { KeyboardArrowLeft, KeyboardArrowRight } from "@mui/icons-material";
 import { Button, Box } from "@mui/material";
 import { Typography } from "@mui/material";
 import * as React from "react";
 
-import StarInactive from "./assets/star.svg";
-import StarActive from "./assets/starActive.svg";
+import StarInactive from "../assets/star.svg";
+import StarActive from "../assets/starActive.svg";
 
 const bubbleBgColor = "#191A23";
 

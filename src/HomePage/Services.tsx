@@ -1,10 +1,10 @@
-import cardSearch from "./assets/servicesCards/cardSearch.svg";
-import cardContent from "./assets/servicesCards/cardContent.svg";
-import cardEmail from "./assets/servicesCards/cardEmail.svg";
-import cardPayClick from "./assets/servicesCards/cardPayClick.svg";
-import cardSocial from "./assets/servicesCards/cardSocial.svg";
-import cardTracking from "./assets/servicesCards/cardTracking.svg";
-import cardFinal from "./assets/servicesCards/cardFinal.svg";
+import cardSearch from "../assets/servicesCards/cardSearch.svg";
+import cardContent from "../assets/servicesCards/cardContent.svg";
+import cardEmail from "../assets/servicesCards/cardEmail.svg";
+import cardPayClick from "../assets/servicesCards/cardPayClick.svg";
+import cardSocial from "../assets/servicesCards/cardSocial.svg";
+import cardTracking from "../assets/servicesCards/cardTracking.svg";
+import cardFinal from "../assets/servicesCards/cardFinal.svg";
 
 import Box from "@mui/material/Box";
 import Grid from "@mui/material/Grid";
@@ -14,7 +14,7 @@ import Typography from "@mui/material/Typography";
 import ArrowOutwardIcon from "@mui/icons-material/ArrowOutward";
 
 import { HeaderBlock } from "./IntroPage.tsx";
-import OpeningQuote from "./OpeningQuote.tsx";
+import OpeningQuote from "../OpeningQuote.tsx";
 
 const cardList = [
   { content: "Search engine optimization", link: "Amazon", imgsrc: cardSearch },
