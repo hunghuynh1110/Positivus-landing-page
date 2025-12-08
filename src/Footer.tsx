@@ -3,13 +3,14 @@ import { Avatar, TextField } from "@mui/material";
 import logo from "./assets/positivusLogoWhite.svg";
 import { Typography } from "@mui/material";
 import { AppBar, Toolbar, Button } from "@mui/material";
-import OpeningQuote from "./OpeningQuote";
 import TwitterIcon from "./assets/logotypes/TwitterIcon.png";
 import LinkedInIcon from "./assets/logotypes/LinkedInIcon.svg";
 import FacebookIcon from "./assets/logotypes/FacebookIcon.svg";
 import { IconButton } from "@mui/material";
 import Divider2 from "./Divider2";
 import Link from "@mui/material/Link";
+
+import { PagesSelector } from "./IntroPage";
 
 const inputProperties = {
   "& .MuiOutlinedInput-root": {
@@ -62,21 +63,7 @@ function FooterTop() {
         </Box>
 
         <Box sx={{ display: "flex", gap: 2 }}>
-          <Button color="inherit" sx={footerLinksFormat}>
-            About us
-          </Button>
-          <Button color="inherit" sx={footerLinksFormat}>
-            Services
-          </Button>
-          <Button color="inherit" sx={footerLinksFormat}>
-            Use Cases
-          </Button>
-          <Button color="inherit" sx={footerLinksFormat}>
-            Pricing
-          </Button>
-          <Button color="inherit" sx={footerLinksFormat}>
-            Blog
-          </Button>
+          <PagesSelector format={footerLinksFormat} />
         </Box>
 
         <Box>
