@@ -11,19 +11,19 @@ import InputFileUpload from "./UploadFileButton";
 const inputProperties = {
   "& .MuiOutlinedInput-root": {
     borderRadius: "10px",
+    backgroundcolor: "white",
 
-    // Remove ghost shadow by resetting root border
     "& fieldset": {
       borderColor: "black",
       borderWidth: "1px",
-      backgroundColor: "white",
     },
-    "&:hover fieldset": {
-      borderColor: "black",
-    },
+
     "&.Mui-focused fieldset": {
       borderColor: "black",
     },
+  },
+  "& .MuiInputBase-root": {
+    backgroundColor: "white",
   },
 };
 
@@ -90,7 +90,15 @@ function InputForm() {
         <Typography variant="subtitle1" sx={{ mb: 1 }}>
           Name
         </Typography>
-        <TextField label="Name" fullWidth size="small" sx={inputProperties} />
+        <TextField
+          placeholder="Name"
+          fullWidth
+          size="small"
+          slotProps={{
+            inputLabel: { shrink: false },
+          }}
+          sx={inputProperties}
+        />
       </Box>
 
       <Box>
@@ -99,9 +107,12 @@ function InputForm() {
         </Typography>
         <TextField
           required
-          label="Email"
+          placeholder="Email*"
           fullWidth
           size="small"
+          slotProps={{
+            inputLabel: { shrink: false },
+          }}
           sx={inputProperties}
         />
       </Box>
@@ -112,13 +123,17 @@ function InputForm() {
         </Typography>
         <TextField
           required
-          label="Message"
+          placeholder="Message*"
           fullWidth
           size="medium"
+          slotProps={{
+            inputLabel: { shrink: false },
+          }}
           sx={{
             ...inputProperties,
             "& .MuiInputBase-root": {
               height: "150px",
+              backgroundColor: "white",
             },
           }}
         />
