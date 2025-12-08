@@ -203,10 +203,7 @@ function Footer() {
       sx={{
         marginTop: 8,
         backgroundColor: "black",
-        paddingTop: "30px",
-        paddingBottom: "30px",
-        paddingLeft: "40px",
-        paddingRight: "40px",
+        padding: " 30px 40px",
         borderTopLeftRadius: "20px",
         borderTopRightRadius: "20px",
       }}
