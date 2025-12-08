@@ -126,7 +126,7 @@ function ContactFooter() {
           minRows={2}
           placeholder="Email*"
           style={{
-            width: "100%",
+            width: "50%",
             borderRadius: "10px",
             border: "1px solid white",
             padding: "10px",
