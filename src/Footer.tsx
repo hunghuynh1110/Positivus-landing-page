@@ -14,6 +14,33 @@ import { TextareaAutosize } from "@mui/material";
 
 import { PagesSelector } from "./IntroPage";
 
+const inputProperties = {
+  "& .MuiOutlinedInput-root": {
+    borderRadius: "8px",
+    "& fieldset": {
+      borderColor: "white",
+      borderWidth: "1px",
+      color: "white",
+    },
+    "&:hover fieldset": {
+      borderColor: "white",
+    },
+    "&.Mui-focused fieldset": {
+      borderColor: "white",
+    },
+  },
+  "& .MuiInputLabel-root": {
+    color: "white",
+    paddingLeft: "10px",
+  },
+  "& .MuiInputLabel-root.Mui-focused": {
+    color: "white",
+  },
+  "& .MuiInputBase-root": {
+    height: "150px",
+  },
+};
+
 const footerLinksFormat = {
   textTransform: "none",
   textDecoration: "underline",
@@ -121,20 +148,18 @@ function ContactFooter() {
           flexGrow: 1,
         }}
       >
-        <TextareaAutosize
-          name="Email footer block"
-          required
-          minRows={2}
-          placeholder="Email*"
-          style={{
-            width: "50%",
-            borderRadius: "10px",
-            border: "1px solid white",
-            padding: "10px",
-            fontSize: "16px",
-            resize: "vertical",
-            backgroundColor: "transparent",
-            color: "white",
+        <TextField
+          placeholder="Email"
+          variant="outlined"
+          size="medium"
+          sx={{
+            ...inputProperties,
+            width: "60%",
+            input: { color: "white" },
+
+            "& .MuiInputBase-root": {
+              height: "35%",
+            },
           }}
         />
         <Button
