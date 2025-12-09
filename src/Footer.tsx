@@ -29,16 +29,6 @@ const inputProperties = {
       borderColor: "white",
     },
   },
-  "& .MuiInputLabel-root": {
-    color: "white",
-    paddingLeft: "10px",
-  },
-  "& .MuiInputLabel-root.Mui-focused": {
-    color: "white",
-  },
-  "& .MuiInputBase-root": {
-    height: "150px",
-  },
 };
 
 const footerLinksFormat = {
