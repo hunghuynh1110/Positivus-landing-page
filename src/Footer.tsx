@@ -10,7 +10,7 @@ import { IconButton } from "@mui/material";
 import Divider2 from "./Divider2";
 import Link from "@mui/material/Link";
 import { useMediaQuery } from "@mui/material";
-import { TextareaAutosize } from "@mui/material";
+import { TextField } from "@mui/material";
 
 import { PagesSelector } from "./IntroPage";
 
