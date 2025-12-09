@@ -4,8 +4,8 @@ import Typography from "@mui/material/Typography";
 import { Button } from "@mui/material";
 import { useState } from "react";
 import ContactIllu from "./assets/contactIllu.svg";
-import { TextareaAutosize } from "@mui/material";
 import InputFileUpload from "./UploadFileButton";
+import { TextField } from "@mui/material";
 
 function CustomRing({ selected }: { selected?: boolean }) {
   return (
@@ -70,15 +70,15 @@ function InputForm() {
         <Typography variant="subtitle1" sx={{ mb: 1 }}>
           Name
         </Typography>
-        <TextareaAutosize
-          name="Name block"
-          minRows={1}
+
+        <TextField
+          required
           placeholder="Name"
           style={{
+            backgroundColor: "white",
             width: "100%",
             borderRadius: "10px",
             border: "1px solid black",
-            padding: "10px",
             fontSize: "16px",
             resize: "vertical",
           }}
@@ -89,16 +89,15 @@ function InputForm() {
         <Typography variant="subtitle1" sx={{ mb: 1 }}>
           Email*
         </Typography>
-        <TextareaAutosize
-          name="Email block"
+
+        <TextField
           required
-          minRows={1}
           placeholder="Email*"
           style={{
+            backgroundColor: "white",
             width: "100%",
             borderRadius: "10px",
             border: "1px solid black",
-            padding: "10px",
             fontSize: "16px",
             resize: "vertical",
           }}
@@ -109,16 +108,17 @@ function InputForm() {
         <Typography variant="subtitle1" sx={{ mb: 1 }}>
           Message*
         </Typography>
-        <TextareaAutosize
-          name="Message block"
+
+        <TextField
           required
+          multiline={true}
           minRows={5}
           placeholder="Message*"
           style={{
+            backgroundColor: "white",
             width: "100%",
             borderRadius: "10px",
             border: "1px solid black",
-            padding: "10px",
             fontSize: "16px",
             resize: "vertical",
           }}
